@@ -1,0 +1,497 @@
+bunka,vzorec,vypoctena_hodnota
+A1,,ÚČETNÍ DENÍK — ČERVEN 2026 (ukázkový měsíc)
+A2,,Doklady: FP = faktura přijatá · FV = faktura vydaná · ID = interní doklad · BV = bankovní výpis. Částky (modře) jsou ilustrativní.
+A4,,Č.
+B4,,Datum
+C4,,Doklad
+D4,,Popis
+E4,,MD
+F4,,DAL
+G4,,Částka (Kč)
+H4,,Středisko
+I4,,Zakázka
+J4,,Poznámka
+K4,,Klient (ID)
+A5,,1
+B5,,01.06.
+C5,,FP-101
+D5,,Nájem kanceláře 06/2026 — základ
+E5,,518.100
+F5,,321.100
+G5,,85000
+H5,,REZIE
+I5,,REZIE
+A6,,2
+B6,,01.06.
+C6,,FP-101
+D6,,Nájem kanceláře 06/2026 — DPH 21 %
+E6,,343.100
+F6,,321.100
+G6,,17850
+H6,,REZIE
+I6,,REZIE
+A7,,3
+B7,,02.06.
+C7,,FP-102
+D7,,Cloud hosting AWS 05/2026 (USA)
+E7,,518.300
+F7,,321.100
+G7,,62000
+H7,,REZIE
+I7,,REZIE
+J7,,přepočet z USD
+A8,,4
+B8,,02.06.
+C8,,FP-102
+D8,,Samovyměření DPH — reverse charge
+E8,,343.200
+F8,,343.500
+G8,,13020
+H8,,REZIE
+I8,,REZIE
+J8,,plný nárok na odpočet
+A9,,5
+B9,,03.06.
+C9,,FP-103
+D9,,"SW licence (IDE, grafické nástroje)"
+E9,,518.310
+F9,,321.100
+G9,,45000
+H9,,REZIE
+I9,,REZIE
+J9,,přepočet z EUR
+A10,,6
+B10,,03.06.
+C10,,FP-103
+D10,,Samovyměření DPH — reverse charge
+E10,,343.200
+F10,,343.500
+G10,,9450
+H10,,REZIE
+I10,,REZIE
+A11,,7
+B11,,05.06.
+C11,,FP-104
+D11,,Účetní služby 05/2026 — základ
+E11,,518.330
+F11,,321.100
+G11,,18000
+H11,,REZIE
+I11,,REZIE
+A12,,8
+B12,,05.06.
+C12,,FP-104
+D12,,Účetní služby — DPH 21 %
+E12,,343.100
+F12,,321.100
+G12,,3780
+H12,,REZIE
+I12,,REZIE
+A13,,9
+B13,,09.06.
+C13,,FP-105
+D13,,Nákup 2× monitor — základ
+E13,,501.100
+F13,,321.100
+G13,,24000
+H13,,REZIE
+I13,,REZIE
+J13,,drobný majetek
+A14,,10
+B14,,09.06.
+C14,,FP-105
+D14,,Nákup 2× monitor — DPH 21 %
+E14,,343.100
+F14,,321.100
+G14,,5040
+H14,,REZIE
+I14,,REZIE
+A15,,11
+B15,,30.06.
+C15,,FP-110
+D15,,"IČO programátoři — 4 faktury (souhrn, à 117 000)"
+E15,,518.510
+F15,,321.100
+G15,,468000
+H15,,VYROBA
+I15,,HRA-2026-014
+J15,,neplátci DPH
+A16,,12
+B16,,30.06.
+C16,,FP-111
+D16,,"IČO programátoři — 3 faktury (souhrn, à 117 000)"
+E16,,518.510
+F16,,321.100
+G16,,351000
+H16,,VYROBA
+I16,,HRA-2026-015
+J16,,neplátci DPH
+A17,,13
+B17,,30.06.
+C17,,FP-112
+D17,,"IČO programátoři — 3 faktury (souhrn, à 117 000)"
+E17,,518.510
+F17,,321.100
+G17,,351000
+H17,,VYROBA
+I17,,LOC-2026-031
+J17,,neplátci DPH
+A18,,14
+B18,,30.06.
+C18,,FP-113
+D18,,"IČO grafici — 3 faktury (souhrn, à 91 000)"
+E18,,518.520
+F18,,321.100
+G18,,273000
+H18,,VYROBA
+I18,,HRA-2026-014
+J18,,neplátci DPH
+A19,,15
+B19,,30.06.
+C19,,FP-114
+D19,,"IČO grafici — 2 faktury (souhrn, à 91 000)"
+E19,,518.520
+F19,,321.100
+G19,,182000
+H19,,VYROBA
+I19,,HRA-2026-016
+J19,,neplátci DPH
+A20,,16
+B20,,30.06.
+C20,,FP-115
+D20,,IČO DevOps Horák — paušál
+E20,,518.530
+F20,,321.100
+G20,,104000
+H20,,REZIE
+I20,,REZIE
+A21,,17
+B21,,30.06.
+C21,,FP-116
+D21,,IČO DevOps Marek — paušál
+E21,,518.530
+F21,,321.100
+G21,,104000
+H21,,REZIE
+I21,,REZIE
+A22,,18
+B22,,30.06.
+C22,,FP-117
+D22,,IČO Ops Tichá — paušál
+E22,,518.530
+F22,,321.100
+G22,,104000
+H22,,REZIE
+I22,,REZIE
+A23,,19
+B23,,18.06.
+C23,,FP-118
+D23,,Certifikace hry — testovací laboratoř
+E23,,518.540
+F23,,321.100
+G23,,40000
+H23,,VYROBA
+I23,,HRA-2026-012
+J23,,certifikace pro jurisdikci odběratele
+A24,,20
+B24,,18.06.
+C24,,FP-118
+D24,,Samovyměření DPH — reverse charge EU
+E24,,343.200
+F24,,343.500
+G24,,8400
+H24,,VYROBA
+I24,,HRA-2026-012
+A25,,21
+B25,,10.06.
+C25,,FV-201
+D25,,"Sazka — rev. share 05/26, hra 008"
+E25,,311.100
+F25,,602.101
+G25,,420000
+H25,,VYROBA
+I25,,HRA-2025-008
+J25,,dle měsíčního výkazu
+K25,,KL-001
+A26,,22
+B26,,10.06.
+C26,,FV-201
+D26,,"Sazka — rev. share 05/26, hra 012"
+E26,,311.100
+F26,,602.101
+G26,,565000
+H26,,VYROBA
+I26,,HRA-2026-012
+K26,,KL-001
+A27,,23
+B27,,10.06.
+C27,,FV-201
+D27,,Sazka — DPH 21 %
+E27,,311.100
+F27,,343.500
+G27,,206850
+H27,,REZIE
+I27,,REZIE
+K27,,KL-001
+A28,,24
+B28,,10.06.
+C28,,FV-202
+D28,,"Beta Ops Malta — rev. share 05/26, hra 008"
+E28,,311.200
+F28,,602.201
+G28,,620000
+H28,,VYROBA
+I28,,HRA-2025-008
+J28,,reverse charge EU
+K28,,KL-002
+A29,,25
+B29,,10.06.
+C29,,FV-202
+D29,,"Beta Ops Malta — rev. share 05/26, hra 019"
+E29,,311.200
+F29,,602.201
+G29,,380000
+H29,,VYROBA
+I29,,HRA-2025-019
+J29,,vč. 55 tis. nově nasazené hry (blok B)
+K29,,KL-002
+A30,,26
+B30,,10.06.
+C30,,FV-203
+D30,,"Gama s.r.o. SK — rev. share 05/26, hra 003"
+E30,,311.200
+F30,,602.201
+G30,,260000
+H30,,VYROBA
+I30,,HRA-2024-003
+J30,,reverse charge EU
+K30,,KL-003
+A31,,27
+B31,,10.06.
+C31,,FV-204
+D31,,"Delta Bet AT — rev. share 05/26, hra 019"
+E31,,311.200
+F31,,602.201
+G31,,285000
+H31,,VYROBA
+I31,,HRA-2025-019
+J31,,reverse charge EU
+K31,,KL-004
+A32,,28
+B32,,10.06.
+C32,,FV-205
+D32,,"Epsilon Play CZ — rev. share 05/26, hra 008"
+E32,,311.100
+F32,,602.101
+G32,,280000
+H32,,VYROBA
+I32,,HRA-2025-008
+K32,,KL-005
+A33,,29
+B33,,10.06.
+C33,,FV-205
+D33,,Epsilon Play — DPH 21 %
+E33,,311.100
+F33,,343.500
+G33,,58800
+H33,,REZIE
+I33,,REZIE
+K33,,KL-005
+A34,,30
+B34,,10.06.
+C34,,FV-206
+D34,,"Zeta Lottery MT — rev. share 05/26, hra 006"
+E34,,311.200
+F34,,602.201
+G34,,165000
+H34,,VYROBA
+I34,,HRA-2025-006
+J34,,"nový klient z ledna (kohorta 1), RC EU"
+K34,,KL-006
+A35,,31
+B35,,10.06.
+C35,,FV-207
+D35,,"Éta Gaming HU — rev. share 05/26, hra 013"
+E35,,311.200
+F35,,602.201
+G35,,130000
+H35,,VYROBA
+I35,,HRA-2025-013
+J35,,"nový klient z dubna (kohorta 2), RC EU"
+K35,,KL-007
+A36,,32
+B36,,30.06.
+C36,,ID-301
+D36,,Hrubé mzdy HPP 06/26 — management
+E36,,521.200
+F36,,331.100
+G36,,330000
+H36,,REZIE
+I36,,REZIE
+J36,,vývoj a grafika fakturují jako IČO (518.510/520)
+A37,,33
+B37,,30.06.
+C37,,ID-301
+D37,,Hrubé mzdy HPP 06/26 — backoffice
+E37,,521.200
+F37,,331.100
+G37,,100000
+H37,,REZIE
+I37,,REZIE
+A38,,34
+B38,,30.06.
+C38,,ID-301
+D38,,"SP zaměstnavatel 24,8 %"
+E38,,524.100
+F38,,336.100
+G38,,106640
+H38,,REZIE
+I38,,REZIE
+A39,,35
+B39,,30.06.
+C39,,ID-301
+D39,,ZP zaměstnavatel 9 %
+E39,,524.200
+F39,,336.200
+G39,,38700
+H39,,REZIE
+I39,,REZIE
+A40,,36
+B40,,30.06.
+C40,,ID-301
+D40,,SP zaměstnanci — srážka
+E40,,331.100
+F40,,336.100
+G40,,30530
+H40,,REZIE
+I40,,REZIE
+A41,,37
+B41,,30.06.
+C41,,ID-301
+D41,,ZP zaměstnanci — srážka
+E41,,331.100
+F41,,336.200
+G41,,19350
+H41,,REZIE
+I41,,REZIE
+A42,,38
+B42,,30.06.
+C42,,ID-301
+D42,,Záloha na daň ze mzdy — srážka
+E42,,331.100
+F42,,342.100
+G42,,48000
+H42,,REZIE
+I42,,REZIE
+A43,,39
+B43,,12.06.
+C43,,BV-06/3
+D43,,Úhrada FV-201 od Sazky
+E43,,221.100
+F43,,311.100
+G43,,1191850
+H43,,REZIE
+I43,,REZIE
+K43,,KL-001
+A44,,40
+B44,,20.06.
+C44,,BV-06/5
+D44,,Úhrada FV-202 od Beta Ops (část)
+E44,,221.100
+F44,,311.200
+G44,,950000
+H44,,REZIE
+I44,,REZIE
+K44,,KL-002
+A45,,41
+B45,,15.06.
+C45,,BV-06/4
+D45,,Úhrada dodavatelských faktur
+E45,,321.100
+F45,,221.100
+G45,,261670
+H45,,REZIE
+I45,,REZIE
+J45,,"nájem, cloud, SW, účetní, HW"
+A46,,42
+B46,,10.06.
+C46,,BV-06/2
+D46,,Výplata čistých mezd za 05/2026
+E46,,331.100
+F46,,221.100
+G46,,333000
+H46,,REZIE
+I46,,REZIE
+A47,,43
+B47,,10.06.
+C47,,BV-06/2
+D47,,Odvod SP za 05/2026
+E47,,336.100
+F47,,221.100
+G47,,150000
+H47,,REZIE
+I47,,REZIE
+A48,,44
+B48,,10.06.
+C48,,BV-06/2
+D48,,Odvod ZP za 05/2026
+E48,,336.200
+F48,,221.100
+G48,,60000
+H48,,REZIE
+I48,,REZIE
+A49,,45
+B49,,10.06.
+C49,,BV-06/2
+D49,,Odvod zálohy na daň za 05/2026
+E49,,342.100
+F49,,221.100
+G49,,47000
+H49,,REZIE
+I49,,REZIE
+A50,,46
+B50,,25.06.
+C50,,BV-06/6
+D50,,Platba DPH za 05/2026
+E50,,343.500
+F50,,221.100
+G50,,62000
+H50,,REZIE
+I50,,REZIE
+A51,,47
+B51,,30.06.
+C51,,BV-06/7
+D51,,Bankovní poplatky
+E51,,568.100
+F51,,221.100
+G51,,1200
+H51,,REZIE
+I51,,REZIE
+A52,,48
+B52,,30.06.
+C52,,BV-06/7
+D52,,Kreditní úrok
+E52,,221.100
+F52,,662.100
+G52,,800
+H52,,REZIE
+I52,,REZIE
+A53,,49
+B53,,30.06.
+C53,,ID-302
+D53,,Odpisy software — aktivované hry 06/2026
+E53,,551.100
+F53,,073.100
+G53,,55000
+H53,,REZIE
+I53,,REZIE
+J53,,"amortizace her žijících 3+ let: 2 640 000 Kč (4 hry, 2022–2023) / 48 měs."
+D54,,KONTROLNÍ SOUČET (obrat MD = obrat DAL)
+G54,=SUM(G5:G53),9424930
+A56,,Jak deník krmí manažerský reporting:
+A57,,"• Přímé náklady hry = SUMIFS přes zakázku na účtech 518.510/520/540 (IČO faktury vývoje, grafiky a certifikace) — přímo z účetnictví."
+A58,,• Výnosy hry = SUMIFS přes zakázku na účtech 602.* → přímý vstup do listu Portfolio (klasifikace WIN/BUST).
+A59,,"• Režie = středisko REZIE (518.100/300/310/330/530, 521.200, 524.*, 501) → režijní pool pro přirážku na přímou hodinu."
+A60,,"• Vývoj a grafika fakturují jako IČO — jejich faktury nesou kód hry, takže přímé náklady her jsou plně v účetnictví (518.510/520/540 dle zakázky). Timesheety slouží ke kontrole fakturovaných hodin a k OH kalkulaci."
+A61,,• DPH: tuzemsko 21 % klasicky; EU/zahraniční odběratelé i dodavatelé v reverse charge (samovyměření 343.200/343.500).
+A62,,"• Odpisy (551/073) = amortizace aktivovaného software her (013, doba 48 měs.; v poolu hry žijící 3+ roky) — nepeněžní náklad; ve Výkazu CF add-back (A.1.1.). Hry se aktivují při vzniku proti aktivaci (587); do režijní přirážky odpisy nevstupují."

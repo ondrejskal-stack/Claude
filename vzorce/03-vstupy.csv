@@ -1,0 +1,230 @@
+bunka,vzorec,vypoctena_hodnota
+A1,,"VSTUPY — MZDY, FIXNÍ NÁKLADY, SAZBY"
+A2,,Legenda: modrý text = vstup k úpravě · černý = vzorec · zelený = odkaz na jiný list · žlutá výplň = klíčový předpoklad
+A4,,Role
+B4,,Počet
+C4,,Fakturace IČO / hrubá mzda (Kč/měs)
+D4,,"Koeficient (HPP 1,35 = odvody; IČO 1,00)"
+E4,,Náklad/osoba (Kč/měs)
+F4,,Celkem (Kč/měs)
+A5,,Programátor (IČO)
+B5,,10
+C5,,117000
+D5,,1
+E5,=C5*D5,117000
+F5,=B5*E5,1170000
+A6,,Grafik (IČO)
+B6,,5
+C6,,91000
+D6,,1
+E6,=C6*D6,91000
+F6,=B6*E6,455000
+A7,,Management (HPP)
+B7,,3
+C7,,110000
+D7,,1.35
+E7,=C7*D7,148500
+F7,=B7*E7,445500
+A8,,Ops / DevOps (IČO)
+B8,,3
+C8,,104000
+D8,,1
+E8,=C8*D8,104000
+F8,=B8*E8,312000
+A9,,Backoffice (HPP)
+B9,,2
+C9,,50000
+D9,,1.35
+E9,=C9*D9,67500
+F9,=B9*E9,135000
+A10,,Celkem osobní náklady a fakturace IČO
+B10,=SUM(B5:B9),23
+F10,=SUM(F5:F9),2517500
+A12,,Fixní neosobní náklady — souhrn z detailního rozpočtu níže (Kč/měs)
+B12,"=SUMIFS($E$36:$E$57,$D$36:$D$57,""Neosobní"")",345000
+A13,,CELKOVÉ FIXNÍ NÁKLADY FIRMY (Kč/měs)
+B13,=F10+B12,2862500
+A14,,Celkové fixní náklady firmy (Kč/rok)
+B14,=B13*12,34350000
+A16,,KAPACITA A HODINOVÉ SAZBY
+A17,,Měsíční fond hodin / osoba
+B17,,174
+A18,,Produktivní (projektové) hodiny / osoba / měs
+B18,,130
+A19,,Utilizace
+B19,=B18/B17,0.747126436781609
+A21,,Přímá sazba programátor (Kč/h)
+B21,=E5/B18,900
+A22,,Přímá sazba grafik (Kč/h)
+B22,=E6/B18,700
+A24,,"Režijní pool = fixní náklady − přímé fakturace vývoje − odpisy her (do přirážky nepatří, viz pozn.)"
+B24,=B13-F5-F6-E47,1182500
+A25,,Kapacita přímých hodin (dev + grafici) hod/měs
+B25,=(B5+B6)*B18,1950
+A26,,Režijní přirážka (Kč / přímá hodina)
+B26,=B24/B25,606.410256410257
+A28,,Plná sazba programátor (Kč/h)
+B28,=B21+B26,1506.41025641026
+A29,,Plná sazba grafik (Kč/h)
+B29,=B22+B26,1306.41025641026
+A31,,"Pozn.: Produktivní hodiny = fond minus dovolená, nemoc, svátky, porady; měřit timesheety a kvartálně přeceňovat. Odpisy aktivovaných her (E47) jsou VYLOUČENY z režijní přirážky: jsou to náklady minulé produkce (portfolia), ne náklady výroby nových her — v přirážce by duplikovaly práci vývojářů, která do plné ceny hry vstupuje už přímo fakturami IČO. Ve firemním P&L (Budget, funkční členění) odpisy správně zůstávají."
+A32,,"Aktivované vývojové náklady dlouhověkých her v odepisování (Kč) — doba odpisu 48 měs. V poolu jsou hry žijící 3 a více let: 2× r. 2022 (Stříbrný důl, Sedmičky retro) + 2× r. 2023 (Kouzelný mlýn, Perly Vltavy); zaokrouhleno."
+B32,,2640000
+C32,,Ověření — plné náklady čtyř her dle Portfolia:
+D32,='Kalkulace a portfolio'!$G$22+'Kalkulace a portfolio'!$G$23+'Kalkulace a portfolio'!$G$25+'Kalkulace a portfolio'!$G$26,2646730.76923077
+E32,,→ ⌀2 640 000; /48 = 55 000 Kč/měs
+A33,,DETAILNÍ ROZPOČET MĚSÍČNÍCH NÁKLADŮ (Kč/měs)
+A34,,Osobní řádky = vzorce z tabulky nahoře. Neosobní řádky = modré vstupy. Odpisy jsou nepeněžní náklad.
+A35,,Položka
+B35,,Účet
+C35,,Funkce
+D35,,Typ
+E35,,Kč/měs
+A36,,Fakturace IČO — programátoři (10 os.)
+B36,,518.510
+C36,,Vývoj
+D36,,Osobní
+E36,=F5,1170000
+A37,,Fakturace IČO — grafici (5 os.)
+B37,,518.520
+C37,,Vývoj
+D37,,Osobní
+E37,=F6,455000
+A38,,"Hrubé mzdy — management: obchod/bizdev (1 os., HPP)"
+B38,,521.200
+C38,,Prodej a marketing
+D38,,Osobní
+E38,=C7,110000
+A39,,"Hrubé mzdy — management: vedení (2 os., HPP)"
+B39,,521.200
+C39,,Správní režie
+D39,,Osobní
+E39,=2*C7,220000
+A40,,Fakturace IČO — ops a devops (3 os.)
+B40,,518.530
+C40,,IT ops
+D40,,Osobní
+E40,=F8,312000
+A41,,"Hrubé mzdy — backoffice (2 os., HPP)"
+B41,,521.200
+C41,,Správní režie
+D41,,Osobní
+E41,=B9*C9,100000
+A42,,Zákonné pojištění z mezd — obchod (SP + ZP)
+B42,,524
+C42,,Prodej a marketing
+D42,,Osobní
+E42,=C7*($D$7-1),38500
+A43,,Zákonné pojištění z mezd — správa (SP + ZP)
+B43,,524
+C43,,Správní režie
+D43,,Osobní
+E43,=(2*C7+B9*C9)*($D$7-1),112000
+A44,,"Licence software — vývojové nástroje (IDE, grafika, enginy)"
+B44,,518.310
+C44,,Vývoj
+D44,,Neosobní
+E44,,45000
+A45,,Cloud a hosting (provoz a testovací prostředí)
+B45,,518.300
+C45,,Vývoj
+D45,,Neosobní
+E45,,62000
+A46,,HW a drobné vybavení pod limit (průměr/měs)
+B46,,501.100
+C46,,Vývoj
+D46,,Neosobní
+E46,,20000
+A47,,"Odpisy software — aktivované hry (nepeněžní, doba 4 roky)"
+B47,,013/551
+C47,,Vývoj
+D47,,Neosobní
+E47,=B32/48,55000
+A48,,"Marketing, veletrhy a konference (průměr/měs)"
+B48,,518.320
+C48,,Prodej a marketing
+D48,,Neosobní
+E48,,25000
+A49,,Náklady na reprezentaci (pohoštění klientů)
+B49,,513.100
+C49,,Prodej a marketing
+D49,,Neosobní
+E49,,10000
+A50,,Nájemné a energie
+B50,,518.100
+C50,,Správní režie
+D50,,Neosobní
+E50,,85000
+A51,,Účetní služby
+B51,,518.330
+C51,,Správní režie
+D51,,Neosobní
+E51,,15000
+A52,,Daňové poradenství a audit
+B52,,518.330
+C52,,Správní režie
+D52,,Neosobní
+E52,,5000
+A53,,Telefony — tarify
+B53,,518.340
+C53,,Správní režie
+D53,,Neosobní
+E53,,6000
+A54,,Internet a konektivita
+B54,,518.340
+C54,,Správní režie
+D54,,Neosobní
+E54,,4000
+A55,,Kancelářské potřeby a provoz
+B55,,501.200
+C55,,Správní režie
+D55,,Neosobní
+E55,,5000
+A56,,Právní služby (průměr/měs)
+B56,,518.330
+C56,,Správní režie
+D56,,Neosobní
+E56,,5000
+A57,,Bankovní poplatky a pojištění firmy
+B57,,568.100
+C57,,Správní režie
+D57,,Neosobní
+E57,,3000
+A58,,CELKEM
+E58,=SUM(E36:E57),2862500
+A59,,Kontrola: osobní detail vs. tabulka (F10) — musí být 0
+B59,"=SUMIFS($E$36:$E$57,$D$36:$D$57,""Osobní"")-F10",0
+A61,,"FUNKČNÍ ČLENĚNÍ NÁKLADŮ (souhrn z detailu, Kč/měs)"
+A62,,Funkce
+B62,,Osobní (Kč/měs)
+C62,,Neosobní (Kč/měs)
+D62,,Celkem (Kč/měs)
+E62,,% z celku
+A63,,Náklady na vývoj
+B63,"=SUMIFS($E$36:$E$57,$C$36:$C$57,""Vývoj"",$D$36:$D$57,""Osobní"")",1625000
+C63,"=SUMIFS($E$36:$E$57,$C$36:$C$57,""Vývoj"",$D$36:$D$57,""Neosobní"")",182000
+D63,=B63+C63,1807000
+E63,=D63/$B$13,0.631266375545852
+A64,,Náklady na prodej a marketing
+B64,"=SUMIFS($E$36:$E$57,$C$36:$C$57,""Prodej a marketing"",$D$36:$D$57,""Osobní"")",148500
+C64,"=SUMIFS($E$36:$E$57,$C$36:$C$57,""Prodej a marketing"",$D$36:$D$57,""Neosobní"")",35000
+D64,=B64+C64,183500
+E64,=D64/$B$13,0.0641048034934498
+A65,,Náklady na IT ops
+B65,"=SUMIFS($E$36:$E$57,$C$36:$C$57,""IT ops"",$D$36:$D$57,""Osobní"")",312000
+C65,"=SUMIFS($E$36:$E$57,$C$36:$C$57,""IT ops"",$D$36:$D$57,""Neosobní"")",0
+D65,=B65+C65,312000
+E65,=D65/$B$13,0.108995633187773
+A66,,"Správní režie (mzdy administrativy, finance, nájem)"
+B66,"=SUMIFS($E$36:$E$57,$C$36:$C$57,""Správní režie"",$D$36:$D$57,""Osobní"")",432000
+C66,"=SUMIFS($E$36:$E$57,$C$36:$C$57,""Správní režie"",$D$36:$D$57,""Neosobní"")",128000
+D66,=B66+C66,560000
+E66,=D66/$B$13,0.195633187772926
+A67,,CELKEM
+B67,=SUM(B63:B66),2517500
+C67,=SUM(C63:C66),345000
+D67,=SUM(D63:D66),2862500
+E67,=D67/$B$13,1
+A68,,Kontrola: rozdíl proti celkovým fixním nákladům (B13) — musí být 0
+B68,=D67-B13,0
+A69,,"Pozn.: Vývoj a ops fakturují jako IČO (518.5xx, faktury nesou kód hry). HPP = management a backoffice. Odpisy (551) = amortizace her aktivovaných PŘI VZNIKU proti účtu aktivace (587) — aktivují se hry splňující kritéria aktivace (očekávaná dlouhodobá životnost dle žánru a komparátorů); v odepisování jsou aktuálně 4 hry žijící 3+ roky, doba odpisu 48 měsíců. Retroaktivní aktivace se neprovádí. Vývojový náklad tak neprojde výsledovkou dvakrát a odpisy nevstupují do režijní přirážky. Reprezentace (513) daňově neuznatelná."

@@ -1,0 +1,79 @@
+bunka,vzorec,vypoctena_hodnota
+A1,,PŘEHLED O PENĚŽNÍCH TOCÍCH — ČERVEN 2026
+A2,,Nepřímá metoda dle ČÚS 023 / vyhl. 500/2002 Sb. Sestaveno vzorci přímo z účetního deníku — při změně deníku se výkaz přepočítá.
+A4,,Ozn.
+B4,,Položka
+C4,,Kč
+A5,,P.
+B5,,Stav peněžních prostředků a ekvivalentů na začátku období
+C5,='Cash-flow 6M'!$B$4,6000000
+B6,,PENĚŽNÍ TOKY Z PROVOZNÍ ČINNOSTI
+A7,,Z.
+B7,,Účetní výsledek hospodaření před zdaněním
+C7,='Předvaha 06-2026'!B39,263260
+A8,,A.1.
+B8,,Úpravy o nepeněžní operace
+C8,=C9+C10,54200
+A9,,A.1.1.
+B9,,Odpisy stálých aktiv
+C9,"=SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,3)=""551"")*'Deník 06-2026'!$G$5:$G$53)",55000
+A10,,A.1.5.
+B10,,Vyúčtované výnosové úroky (−) / nákladové úroky (+)
+C10,"=-SUMPRODUCT((LEFT('Deník 06-2026'!$F$5:$F$53,3)=""662"")*'Deník 06-2026'!$G$5:$G$53)+SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,3)=""662"")*'Deník 06-2026'!$G$5:$G$53)",-800
+A11,,A.*
+B11,,Čistý provozní CF před změnami pracovního kapitálu
+C11,=C7+C8,317460
+A12,,A.2.
+B12,,Změny stavu nepeněžních složek pracovního kapitálu
+C12,=C13+C14+C15,909520
+A13,,A.2.1.
+B13,,Změna stavu pohledávek z provozní činnosti (vč. DPH)
+C13,"=-(SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,3)=""311"")*'Deník 06-2026'!$G$5:$G$53)-SUMPRODUCT((LEFT('Deník 06-2026'!$F$5:$F$53,3)=""311"")*'Deník 06-2026'!$G$5:$G$53))-(SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,3)=""343"")*'Deník 06-2026'!$G$5:$G$53)-SUMPRODUCT((LEFT('Deník 06-2026'!$F$5:$F$53,3)=""343"")*'Deník 06-2026'!$G$5:$G$53))",-1051820
+A14,,A.2.2.
+B14,,Změna stavu krátkodobých závazků z provozní činnosti
+C14,"=(SUMPRODUCT((LEFT('Deník 06-2026'!$F$5:$F$53,3)=""321"")*'Deník 06-2026'!$G$5:$G$53)-SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,3)=""321"")*'Deník 06-2026'!$G$5:$G$53))+(SUMPRODUCT((LEFT('Deník 06-2026'!$F$5:$F$53,3)=""331"")*'Deník 06-2026'!$G$5:$G$53)-SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,3)=""331"")*'Deník 06-2026'!$G$5:$G$53))+(SUMPRODUCT((LEFT('Deník 06-2026'!$F$5:$F$53,3)=""336"")*'Deník 06-2026'!$G$5:$G$53)-SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,3)=""336"")*'Deník 06-2026'!$G$5:$G$53))+(SUMPRODUCT((LEFT('Deník 06-2026'!$F$5:$F$53,3)=""342"")*'Deník 06-2026'!$G$5:$G$53)-SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,3)=""342"")*'Deník 06-2026'!$G$5:$G$53))",1961340
+A15,,A.2.3.
+B15,,Změna stavu zásob
+C15,,0
+A16,,A.**
+B16,,Čistý provozní CF před zdaněním
+C16,=C11+C12,1226980
+A17,,A.4.
+B17,,Přijaté úroky
+C17,"=SUMPRODUCT((LEFT('Deník 06-2026'!$F$5:$F$53,3)=""662"")*'Deník 06-2026'!$G$5:$G$53)",800
+A18,,A.5.
+B18,,Zaplacená daň z příjmů právnických osob (zálohy)
+C18,,0
+A19,,A.***
+B19,,ČISTÝ PENĚŽNÍ TOK Z PROVOZNÍ ČINNOSTI
+C19,=C16+C17+C18,1227780
+B20,,PENĚŽNÍ TOKY Z INVESTIČNÍ ČINNOSTI
+A21,,B.1.
+B21,,Výdaje spojené s nabytím stálých aktiv
+C21,,0
+A22,,B.***
+B22,,ČISTÝ PENĚŽNÍ TOK Z INVESTIČNÍ ČINNOSTI
+C22,=C21,0
+B23,,PENĚŽNÍ TOKY Z FINANČNÍ ČINNOSTI
+A24,,C.1.
+B24,,"Změna stavu závazků z financování (úvěry, zápůjčky)"
+C24,,0
+A25,,C.***
+B25,,ČISTÝ PENĚŽNÍ TOK Z FINANČNÍ ČINNOSTI
+C25,=C24,0
+A26,,F.
+B26,,ČISTÉ ZVÝŠENÍ / SNÍŽENÍ PENĚŽNÍCH PROSTŘEDKŮ
+C26,=C19+C22+C25,1227780
+A27,,R.
+B27,,Stav peněžních prostředků a ekvivalentů na konci období
+C27,=C5+C26,7227780
+A29,,KONTROLA
+B30,,Změna zůstatku 221 dle deníku (MD − DAL)
+C30,"=SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,3)=""221"")*'Deník 06-2026'!$G$5:$G$53)-SUMPRODUCT((LEFT('Deník 06-2026'!$F$5:$F$53,3)=""221"")*'Deník 06-2026'!$G$5:$G$53)",1227780
+B31,,Rozdíl proti řádku F. (musí být 0)
+C31,=C26-C30,0
+A33,,Poznámky k výkazu:
+A34,,"• Řádky s modrou nulou jsou položky, které v ukázkovém měsíci nenastaly (odpisy, zásoby, zálohy na daň PO, investice, financování) — ve skutečném provozu se doplní."
+A35,,"• Nákup HW v červnu šel do spotřeby (účet 501, drobný majetek), proto není v investiční činnosti; HW nad limit by šel na 022 a objevil se v B.1."
+A36,,• Záporný provozní CF jednoho měsíce není sám o sobě problém — fakturace odběratelům kolísá; sledovat trend a polštář na listu Cash-flow 6M.
+A37,,"• Srážková daň a odvody zaměstnanců jsou změnou závazků (A.2.2.), nikoli daní z příjmů firmy (A.5.)."

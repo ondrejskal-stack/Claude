@@ -1,0 +1,66 @@
+bunka,vzorec,vypoctena_hodnota
+A1,,PLÁN vs. SKUTEČNOST — ČERVEN 2026
+A2,,Plán = Budget 2026 (roční plán) pro zvolený měsíc a plánované náklady z listu Vstupy. Skutečnost = vzorci přímo z účetního deníku.
+A4,,Srovnávaný měsíc budgetu (1–12)
+B4,,6
+A5,,Tolerance odchylky pro semafor
+B5,,0.1
+A7,,Položka
+B7,,Plán (Kč)
+C7,,Skutečnost (Kč)
+D7,,Odchylka (Kč)
+E7,,Odchylka (%)
+F7,,Semafor
+G7,,Komentář (příklad)
+A8,,Výnosy — licence her
+B8,"=INDEX(Budget!$C$26:$N$26,1,$B$4)",3370531.6491091
+C8,"=SUMPRODUCT((LEFT('Deník 06-2026'!$F$5:$F$53,3)=""602"")*'Deník 06-2026'!$G$5:$G$53)",3105000
+D8,=C8-B8,-265531.649109099
+E8,"=IF(B8=0,"""",D8/ABS(B8))",-0.0787803458778631
+F8,"=IF(E8="""",""—"",IF(ABS(E8)>$B$5,""⚠ mimo toleranci"",""OK""))",OK
+G8,,"Hlavní odchylka: GGR na hru pod plánem — sledovat 3 měsíce, pak aktualizovat driver v Budgetu"
+A9,,Ostatní výnosy (úroky)
+B9,,0
+C9,"=SUMPRODUCT((LEFT('Deník 06-2026'!$F$5:$F$53,3)=""662"")*'Deník 06-2026'!$G$5:$G$53)",800
+D9,=C9-B9,800
+E9,"=IF(B9=0,"""",D9/ABS(B9))",
+F9,"=IF(E9="""",""—"",IF(ABS(E9)>$B$5,""⚠ mimo toleranci"",""OK""))",—
+A10,,VÝNOSY CELKEM
+B10,=B8+B9,3370531.6491091
+C10,=C8+C9,3105800
+D10,=C10-B10,-264731.649109099
+E10,"=IF(B10=0,"""",D10/ABS(B10))",-0.0785429945982181
+F10,"=IF(E10="""",""—"",IF(ABS(E10)>$B$5,""⚠ mimo toleranci"",""OK""))",OK
+A11,,Osobní náklady a fakturace IČO (521 + 524 + 518.51–53)
+B11,=Vstupy!$F$10,2517500
+C11,"=SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,3)=""521"")*'Deník 06-2026'!$G$5:$G$53)+SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,3)=""524"")*'Deník 06-2026'!$G$5:$G$53)+SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,6)=""518.51"")*'Deník 06-2026'!$G$5:$G$53)+SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,6)=""518.52"")*'Deník 06-2026'!$G$5:$G$53)+SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,6)=""518.53"")*'Deník 06-2026'!$G$5:$G$53)",2512340
+D11,=C11-B11,-5160
+E11,"=IF(B11=0,"""",D11/ABS(B11))",-0.00204965243296922
+F11,"=IF(E11="""",""—"",IF(ABS(E11)>$B$5,""⚠ mimo toleranci"",""OK""))",OK
+G11,,"Drží se plánu — fakturace IČO i mzdy režie jsou fixní, drobný rozdíl = zaokrouhlení paušálů"
+A12,,"Ostatní režijní náklady (nájem, cloud, SW, služby…)"
+B12,=Vstupy!$B$12,345000
+C12,"=SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,1)=""5"")*'Deník 06-2026'!$G$5:$G$53)-C11",330200
+D12,=C12-B12,-14800
+E12,"=IF(B12=0,"""",D12/ABS(B12))",-0.0428985507246377
+F12,"=IF(E12="""",""—"",IF(ABS(E12)>$B$5,""⚠ mimo toleranci"",""OK""))",OK
+G12,,Mírně pod plánem
+A13,,NÁKLADY CELKEM
+B13,=B11+B12,2862500
+C13,=C11+C12,2842540
+D13,=C13-B13,-19960
+E13,"=IF(B13=0,"""",D13/ABS(B13))",-0.00697292576419214
+F13,"=IF(E13="""",""—"",IF(ABS(E13)>$B$5,""⚠ mimo toleranci"",""OK""))",OK
+A14,,EBITDA / VH PŘED ZDANĚNÍM
+B14,=B10-B13,508031.649109099
+C14,=C10-C13,263260
+D14,=C14-B14,-244771.649109099
+E14,"=IF(B14=0,"""",D14/ABS(B14))",-0.481803937881309
+F14,"=IF(E14="""",""—"",IF(ABS(E14)>$B$5,""⚠ mimo toleranci"",""OK""))",⚠ mimo toleranci
+G14,,Celá odchylka jde z výnosů — náklady jsou pod kontrolou
+A17,,Jak s listem pracovat:
+A18,,• Odchylku VŽDY rozkládat: kolik jde z výnosů (objem × mix her × noví odběratelé) a kolik z nákladů. U této firmy budou náklady skoro vždy na plánu — příběh měsíce je ve výnosech.
+A19,,• Detail výnosové odchylky per hra: list Pohled per hra (skutečnost z deníku) proti klasifikaci na listu Portfolio. Budget záměrně neplánuje výnos konkrétní hry — plánuje portfolio (medián × počet releasů).
+A20,,• Odchylka EBITDA ≠ odchylka hotovosti — dopad do peněz ukazuje Výkaz CF 06-2026 (pracovní kapitál) a projekce na listu Cash-flow 6M.
+A21,,• Tento list = řádek D+10 v harmonogramu uzávěrky: komentář odchylek do měsíčního reporting packu. Komentáře ve sloupci G přepisujte každý měsíc vlastními.
+A22,,"• Pokud se skutečnost systematicky odchyluje 3+ měsíce stejným směrem, neopravujte komentář, ale drivery Budgetu (GGR na hru, tempo nasazování, podíly klientů) — rolling forecast."

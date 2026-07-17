@@ -1,0 +1,36 @@
+radek,A,B,C,D,E,F,G,H
+1,CASH-FLOW PROJEKCE ČERVENEC–PROSINEC 2026 — NAVAZUJE NA PLÁN (ROZPAD TRŽEB),,,,,,,
+2,Tržby se tahají přímo z plánových měsíců listu Rozpad tržeb 2026 (žádný vlastní model — jeden zdroj pravdy). Inkasa = fakturace posunutá o DSO; faktury jsou placené do měsíce.,,,,,,,
+4,Hotovost k 1. 6. 2026 (Kč) — používá i Výkaz CF,6000000,,,,,,
+5,Čistý peněžní tok června (z Výkazu CF),1227780,,,,,,
+6,Hotovost k 1. 7. 2026 — start projekce,7227780,,,,,,
+7,DSO — posun inkasa (měsíce),1,,,,,,
+8,DPH — kvartální platba (Kč),550000,,,,,,
+10,Položka,,Červenec,Srpen,Září,Říjen,Listopad,Prosinec
+11,Měsíc č.,,7,8,9,10,11,12
+13,Tržby A — royalty z GGR (stávající klienti × portfolio),,3046620.21977548,3108245.03785731,3170409.93861445,3233118.78225322,3296375.45407992,3360183.86465532
+14,Tržby B — nové portfolio u stávajících,,100000,100000,100000,100000,100000,100000
+15,Tržby C — noví klienti (kohorty),,315000,345000,375000,405000,525000,570000
+16,TRŽBY CELKEM (fakturace dle plánu),,3461620.21977548,3553245.03785731,3645409.93861445,3738118.78225322,3921375.45407992,4030183.86465532
+17,Inkasa (fakturace posunutá o DSO),,3105000,3461620.21977548,3553245.03785731,3645409.93861445,3738118.78225322,3921375.45407992
+18,Náklady na prodej a marketing,,-183500,-183500,-183500,-183500,-183500,-183500
+19,Náklady na vývoj,,-1807000,-1807000,-1807000,-1807000,-1807000,-1807000
+20,"Správní režie (mzdy administrativy, finance, nájem)",,-560000,-560000,-560000,-560000,-560000,-560000
+21,Náklady na IT ops,,-312000,-312000,-312000,-312000,-312000,-312000
+22,"Odpisy software (her) — nepeněžní, přičteny zpět (+)",,55000,55000,55000,55000,55000,55000
+23,DPH (kvartálně),,0,0,-550000,0,0,-550000
+24,PENĚŽNÍ VÝDAJE Z PROVOZNÍ ČINNOSTI CELKEM,,-2807500,-2807500,-3357500,-2807500,-2807500,-3357500
+25,PROVOZNÍ CASH FLOW (inkasa − provozní výdaje),,297500,654120.219775484,195745.037857306,837909.938614452,930618.782253223,563875.454079915
+26,Investiční výdaje — aktivace / nákup software a technologií (CAPEX),,-120000,0,0,-80000,0,0
+27,CASH FLOW Z INVESTIČNÍ ČINNOSTI,,-120000,0,0,-80000,0,0
+28,Čistý peněžní tok (provozní + investiční),,177500,654120.219775484,195745.037857306,757909.938614452,930618.782253223,563875.454079915
+29,KONEČNÁ HOTOVOST,,7405280,8059400.21977548,8255145.25763279,9013055.19624724,9943673.97850047,10507549.4325804
+30,Minimální polštář (3× fixní náklady),,8587500,8587500,8587500,8587500,8587500,8587500
+31,Status,,POD POLŠTÁŘEM!,POD POLŠTÁŘEM!,POD POLŠTÁŘEM!,OK,OK,OK
+33,Poznámky:,,,,,,,
+34,• Struktura odpovídá výkazu CF: PROVOZNÍ část (funkční výdaje + odpisy zpět + DPH — DPH je provozní položka) a INVESTIČNÍ část (CAPEX) odděleně; čistý tok = součet.,,,,,,,
+35,• Tržby projekce = plánové měsíce z Rozpadu tržeb (= Budget); inkasa s DSO 1 měsíc: červenec inkasuje červnovou fakturaci (3 105 000 Kč z deníku).,,,,,,,
+36,"• Odpisy = amortizace aktivovaných her (software, 48 měs.) — v nákladech ano, ve výdajích ne, proto se přičítají zpět; výdajem jsou skutečné investice (CAPEX).",,,,,,,
+37,• Start projekce = hotovost k 1. 6. + skutečný červnový tok z Výkazu CF — projekce navazuje na účetnictví.,,,,,,,
+38,• Zjednodušení: inkasa bez DPH (u tuzemských klientů DPH přijde a odteče — kvartální odhad 550 tis. odpovídá tuzemské fakturaci Sazka + Epsilon); model je před daní z příjmů PO (21 %).,,,,,,,
+39,"• Stress test: snižte podíl Sazky v Budgetu, zvyšte DSO nebo CAPEX a sledujte status proti polštáři.",,,,,,,

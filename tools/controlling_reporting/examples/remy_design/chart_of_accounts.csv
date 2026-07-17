@@ -1,0 +1,12 @@
+ucet,nazev,poznamka
+211000,Pokladna,hotovostní tržby a drobné výdaje
+221000,Bankovní účty,
+311000,Odběratelé,pohledávky za vydanými fakturami
+321000,Dodavatelé,závazky za přijatými fakturami
+331000,Zaměstnanci,mzdové závazky
+501000,Spotřeba materiálu,přímý materiál na zakázku (dřevo apod.)
+512000,Cestovné,
+518000,Ostatní služby,nájem dílny a prostor
+521000,Mzdové náklady,
+601000,Tržby za vlastní výrobky,zakázková výroba nábytku i drobný hotovostní prodej
+604000,Tržby za zboží,prodej materiálu a odřezků

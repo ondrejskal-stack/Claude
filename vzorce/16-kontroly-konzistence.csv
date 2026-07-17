@@ -1,0 +1,96 @@
+bunka,vzorec,vypoctena_hodnota
+A1,,KONTROLY KONZISTENCE — ŽIVÉ VAZBY MEZI LISTY
+A2,,"Všechny hodnoty musí být 0 (rozdíly), resp. 12 (počty měsíců). Sloupec Status vyhodnocuje automaticky — po jakékoli změně sešitu sem nahlédněte."
+A4,,#
+B4,,Kontrola (co na co navazuje)
+C4,,Hodnota
+D4,,Očekáváno
+E4,,Status
+A5,,1
+B5,,Vstupy: detail osobních nákladů = mzdová tabulka
+C5,=Vstupy!B59,0
+D5,,0
+E5,"=IF(ROUND(C5,0)=0,""✓ OK"",""✗ CHYBA"")",✓ OK
+A6,,2
+B6,,Vstupy: funkční členění = celkové fixní náklady
+C6,=Vstupy!B68,0
+D6,,0
+E6,"=IF(ROUND(C6,0)=0,""✓ OK"",""✗ CHYBA"")",✓ OK
+A7,,3
+B7,,Vstupy: fixní náklady = osobní + neosobní
+C7,=Vstupy!B13-Vstupy!F10-Vstupy!B12,0
+D7,,0
+E7,"=IF(ROUND(C7,0)=0,""✓ OK"",""✗ CHYBA"")",✓ OK
+A8,,4
+B8,,Kalkulace hry: plný náklad = přímý + režie (ze sazeb Vstupů)
+C8,='Kalkulace a portfolio'!B10-'Kalkulace a portfolio'!B8-'Kalkulace a portfolio'!B9,0
+D8,,0
+E8,"=IF(ROUND(C8,0)=0,""✓ OK"",""✗ CHYBA"")",✓ OK
+A9,,5
+B9,,"Deník: obrat MD = obrat DAL (předvaha, podvojnost)"
+C9,='Předvaha 06-2026'!E34,0
+D9,,0
+E9,"=IF(ROUND(C9,0)=0,""✓ OK"",""✗ CHYBA"")",✓ OK
+A10,,6
+B10,,Výkaz CF: nepřímá metoda = skutečný pohyb na bank. účtu (221)
+C10,='Výkaz CF 06-2026'!C31,0
+D10,,0
+E10,"=IF(ROUND(C10,0)=0,""✓ OK"",""✗ CHYBA"")",✓ OK
+A11,,7
+B11,,Rozpad tržeb: červnové tržby = účty 602 v deníku
+C11,"='Rozpad tržeb 2026'!H42-SUMPRODUCT((LEFT('Deník 06-2026'!$F$5:$F$53,3)=""602"")*'Deník 06-2026'!$G$5:$G$53)",0
+D11,,0
+E11,"=IF(ROUND(C11,0)=0,""✓ OK"",""✗ CHYBA"")",✓ OK
+A12,,8
+B12,,Rozpad tržeb: červnové náklady = účty 5xx v deníku
+C12,"='Rozpad tržeb 2026'!H44-SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,1)=""5"")*'Deník 06-2026'!$G$5:$G$53)",0
+D12,,0
+E12,"=IF(ROUND(C12,0)=0,""✓ OK"",""✗ CHYBA"")",✓ OK
+A13,,9
+B13,,"Rozpad tržeb: počet měsíců, kdy tržby > náklady"
+C13,=SUMPRODUCT(--('Rozpad tržeb 2026'!C42:N42>'Rozpad tržeb 2026'!C44:N44)),12
+D13,,12
+E13,"=IF(C13=12,""✓ OK"",""✗ CHYBA"")",✓ OK
+A14,,10
+B14,,Cash-flow 6M: tržby projekce = plán z Rozpadu (červenec)
+C14,='Cash-flow 6M'!C16-'Rozpad tržeb 2026'!I42,0
+D14,,0
+E14,"=IF(ROUND(C14,0)=0,""✓ OK"",""✗ CHYBA"")",✓ OK
+A15,,11
+B15,,Cash-flow 6M: funkční výdaje M1 = −fixní náklady Vstupy
+C15,=SUM('Cash-flow 6M'!C18:C21)+Vstupy!B13,0
+D15,,0
+E15,"=IF(ROUND(C15,0)=0,""✓ OK"",""✗ CHYBA"")",✓ OK
+A16,,12
+B16,,Budget: náklady celkem = fixní náklady Vstupy
+C16,=Budget!B64,0
+D16,,0
+E16,"=IF(ROUND(C16,0)=0,""✓ OK"",""✗ CHYBA"")",✓ OK
+A17,,13
+B17,,Budget: počet měsíců s kladným očekávaným ziskem
+C17,=SUMPRODUCT(--(Budget!C61:N61>0)),12
+D17,,12
+E17,"=IF(C17=12,""✓ OK"",""✗ CHYBA"")",✓ OK
+A18,,14
+B18,,Plán vs. skutečnost: plán výnosů = Budget (zvolený měsíc)
+C18,"='Plán vs. skutečnost'!B8-INDEX(Budget!$C$26:$N$26,1,'Plán vs. skutečnost'!$B$4)",0
+D18,,0
+E18,"=IF(ROUND(C18,0)=0,""✓ OK"",""✗ CHYBA"")",✓ OK
+A19,,15
+B19,,Plán vs. skutečnost: plán nákladů = fixní náklady Vstupy
+C19,='Plán vs. skutečnost'!B13-Vstupy!B13,0
+D19,,0
+E19,"=IF(ROUND(C19,0)=0,""✓ OK"",""✗ CHYBA"")",✓ OK
+A20,,16
+B20,,Uzávěrka: účetnictví vs. model (drobný rozdíl < 26 tis. = 1 %)
+C20,='Měsíční uzávěrka'!B20,-5160
+D20,,±26 000
+E20,"=IF(ABS(C20)<26000,""✓ OK"",""✗ CHYBA"")",✓ OK
+A22,,17
+B22,,Budget = Rozpad tržeb: plánové výnosy července shodné
+C22,=Budget!I26-'Rozpad tržeb 2026'!I42,0
+D22,,0
+E22,"=IF(ROUND(C22,0)=0,""✓ OK"",""✗ CHYBA"")",✓ OK
+A23,,CELKOVÝ STAV SEŠITU
+C23,"=IF(COUNTIF(E5:E22,""✗ CHYBA"")=0,""✓ VŠE KONZISTENTNÍ"",""✗ ZKONTROLUJTE CHYBY"")",✓ VŠE KONZISTENTNÍ
+A25,,"Logický tok sešitu: Vstupy (sazby, detailní rozpočet) → Kalkulace hry a Portfolio (náklady a payback her) → Budget (roční plán) → Rozpad tržeb (ACT+plán) → Cash-flow 6M (projekce) → Deník → Předvaha → Výkaz CF → Pohled per hra → Plán vs. skutečnost → Měsíční uzávěrka (proces)."

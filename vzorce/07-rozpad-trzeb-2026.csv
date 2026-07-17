@@ -1,0 +1,378 @@
+bunka,vzorec,vypoctena_hodnota
+A1,,ROZPAD TRŽEB 2026 — ACT (leden–červen) / PLÁN (červenec–prosinec)
+A2,,"Tři tržbové bloky (A/B/C), blok A rozpadlý na 5 klientů. V ACT je výnos per klient skutečnost z výkazů (modře); v PLÁNU se počítá podílem z Budgetu (zelené odkazy — jeden zdroj pravdy)."
+A4,,"Plán (červenec–prosinec) se tahá přímo z Budgetu 2026 — drivery (živé hry, GGR, sazba, podíly klientů) se nastavují VÝHRADNĚ tam. Jeden závazný plán, žádný paralelní model."
+A12,,Položka
+C12,,Leden
+D12,,Únor
+E12,,Březen
+F12,,Duben
+G12,,Květen
+H12,,Červen
+I12,,Červenec
+J12,,Srpen
+K12,,Září
+L12,,Říjen
+M12,,Listopad
+N12,,Prosinec
+P12,,Rok 2026
+A13,,Režim
+C13,,ACT
+D13,,ACT
+E13,,ACT
+F13,,ACT
+G13,,ACT
+H13,,ACT
+I13,,PLÁN
+J13,,PLÁN
+K13,,PLÁN
+L13,,PLÁN
+M13,,PLÁN
+N13,,PLÁN
+A14,,KLÍČOVÉ PROVOZNÍ METRIKY
+A15,,Aktivní B2B klienti — loterie/operátoři (kumulativně)
+C15,,6
+D15,,6
+E15,,6
+F15,,7
+G15,,7
+H15,,7
+I15,"=H15+IF(7=Budget!$F$11,1,0)",7
+J15,"=I15+IF(8=Budget!$F$11,1,0)",7
+K15,"=J15+IF(9=Budget!$F$11,1,0)",7
+L15,"=K15+IF(10=Budget!$F$11,1,0)",7
+M15,"=L15+IF(11=Budget!$F$11,1,0)",8
+N15,"=M15+IF(12=Budget!$F$11,1,0)",8
+A16,,Velikost portfolia — hry dostupné k licencování (kumulativně)
+C16,,118
+D16,,120
+E16,,123
+F16,,125
+G16,,128
+H16,,130
+I16,=H16+2.5,132.5
+J16,=I16+2.5,135
+K16,=J16+2.5,137.5
+L16,=K16+2.5,140
+M16,=L16+2.5,142.5
+N16,=M16+2.5,145
+A17,,Živé hry generující výnos (nasazené u operátorů)
+C17,,60
+D17,,61
+E17,,62
+F17,,63
+G17,,64
+H17,,65
+I17,=Budget!I15,66
+J17,=Budget!J15,67
+K17,=Budget!K15,68
+L17,=Budget!L15,69
+M17,=Budget!M15,70
+N17,=Budget!N15,71
+A19,,A.  STÁVAJÍCÍ KLIENTI × STÁVAJÍCÍ PORTFOLIO — ROYALTY Z GGR (rozpad na klienty)
+A20,,Živé hry generující výnos
+C20,=C17,60
+D20,=D17,61
+E20,=E17,62
+F20,=F17,63
+G20,=G17,64
+H20,=H17,65
+I20,=I17,66
+J20,=J17,67
+K20,=K17,68
+L20,=L17,69
+M20,=M17,70
+N20,=N17,71
+A21,,Průměrný měsíční GGR na jednu živou hru (Kč)
+C21,=C22/C20,466666.666666667
+D21,=D22/D20,451639.344262295
+E21,=E22/E20,455645.161290323
+F21,=F22/F20,423015.873015873
+G21,=G22/G20,423437.5
+H21,=H22/H20,423846.153846154
+I21,=Budget!I16,461609.124208407
+J21,=Budget!J16,463917.169829449
+K21,=Budget!K16,466236.755678596
+L21,=Budget!L16,468567.939456989
+M21,=Budget!M16,470910.779154274
+N21,=Budget!N16,473265.333050045
+A22,,Implikovaný síťový GGR — celá síť her (Kč)
+C22,=C29/C23,28000000
+D22,=D29/D23,27550000
+E22,=E29/E23,28250000
+F22,=F29/F23,26650000
+G22,=G29/G23,27100000
+H22,=H29/H23,27550000
+I22,=I20*I21,30466202.1977548
+J22,=J20*J21,31082450.3785731
+K22,=K20*K21,31704099.3861445
+L22,=L20*L21,32331187.8225322
+M22,=M20*M21,32963754.5407992
+N22,=N20*N21,33601838.6465532
+A23,,Sazba royalty / licenčního poplatku studia
+C23,,0.1
+D23,,0.1
+E23,,0.1
+F23,,0.1
+G23,,0.1
+H23,,0.1
+I23,=Budget!$B$9,0.1
+J23,=Budget!$B$9,0.1
+K23,=Budget!$B$9,0.1
+L23,=Budget!$B$9,0.1
+M23,=Budget!$B$9,0.1
+N23,=Budget!$B$9,0.1
+A24,,   KL-001 Sazka a.s.
+C24,,1120000
+D24,,1100000
+E24,,1110000
+F24,,1050000
+G24,,1060000
+H24,,985000
+I24,=Budget!I18,1218648.08791019
+J24,=Budget!J18,1243298.01514292
+K24,=Budget!K18,1268163.97544578
+L24,=Budget!L18,1293247.51290129
+M24,=Budget!M18,1318550.18163197
+N24,=Budget!N18,1344073.54586213
+P24,=SUM(C24:N24),14110981.3188943
+A25,,   KL-002 Beta Ops Ltd.
+C25,,700000
+D25,,690000
+E25,,725000
+F25,,680000
+G25,,690000
+H25,,945000
+I25,=Budget!I19,609324.043955097
+J25,=Budget!J19,621649.007571461
+K25,=Budget!K19,634081.987722891
+L25,=Budget!L19,646623.756450645
+M25,=Budget!M19,659275.090815983
+N25,=Budget!N19,672036.772931064
+P25,=SUM(C25:N25),8272990.65944714
+A26,,   KL-004 Delta Bet GmbH
+C26,,420000
+D26,,405000
+E26,,410000
+F26,,395000
+G26,,400000
+H26,,285000
+I26,=Budget!I20,487459.235164078
+J26,=Budget!J20,497319.206057169
+K26,=Budget!K20,507265.590178312
+L26,=Budget!L20,517299.005160516
+M26,=Budget!M20,527420.072652787
+N26,=Budget!N20,537629.418344851
+P26,=SUM(C26:N26),5389392.52755771
+A27,,   KL-003 Gama s.r.o.
+C27,,280000
+D27,,280000
+E27,,300000
+F27,,260000
+G27,,280000
+H27,,260000
+I27,=Budget!I21,365594.426373058
+J27,=Budget!J21,372989.404542877
+K27,=Budget!K21,380449.192633734
+L27,=Budget!L21,387974.253870387
+M27,=Budget!M21,395565.05448959
+N27,=Budget!N21,403222.063758638
+P27,=SUM(C27:N27),3965794.39566828
+A28,,   KL-005 Epsilon Play s.r.o.
+C28,,280000
+D28,,280000
+E28,,280000
+F28,,280000
+G28,,280000
+H28,,280000
+I28,=Budget!I22,365594.426373058
+J28,=Budget!J22,372989.404542877
+K28,=Budget!K22,380449.192633734
+L28,=Budget!L22,387974.253870387
+M28,=Budget!M22,395565.05448959
+N28,=Budget!N22,403222.063758638
+P28,=SUM(C28:N28),3985794.39566828
+A29,,Výnos A — royalty z GGR celkem (Kč)
+C29,=SUM(C24:C28),2800000
+D29,=SUM(D24:D28),2755000
+E29,=SUM(E24:E28),2825000
+F29,=SUM(F24:F28),2665000
+G29,=SUM(G24:G28),2710000
+H29,=SUM(H24:H28),2755000
+I29,=SUM(I24:I28),3046620.21977548
+J29,=SUM(J24:J28),3108245.03785731
+K29,=SUM(K24:K28),3170409.93861445
+L29,=SUM(L24:L28),3233118.78225322
+M29,=SUM(M24:M28),3296375.45407992
+N29,=SUM(N24:N28),3360183.86465532
+P29,=SUM(C29:N29),35724953.2972357
+A31,,"B.  STÁVAJÍCÍ KLIENTI × NOVÉ PORTFOLIO — nové hry (30 ročně), náběh u stávajících"
+A32,,Nově nasazené nové hry u stávajících klientů (ks)
+C32,,2
+D32,,3
+E32,,1
+F32,,3
+G32,,2
+H32,,2
+I32,,3
+J32,,3
+K32,,3
+L32,,3
+M32,,3
+N32,,3
+A33,,Výnos B — stávající klienti × nové portfolio (Kč)
+C33,,60000
+D33,,75000
+E33,,40000
+F33,,85000
+G33,,70000
+H33,,55000
+I33,=Budget!I24,100000
+J33,=Budget!J24,100000
+K33,=Budget!K24,100000
+L33,=Budget!L24,100000
+M33,=Budget!M24,100000
+N33,=Budget!N24,100000
+P33,=SUM(C33:N33),985000
+A35,,C.  NOVÍ KLIENTI (NÁBĚH DLE KOHORT) — nový odběratel odebírá 1–2 hry měsíčně
+A36,,   Kohorta 1 — klient získaný v lednu (výnos běží a roste celý rok)
+C36,,90000
+D36,,105000
+E36,,125000
+F36,,140000
+G36,,155000
+H36,,165000
+I36,"=IF(7>=Budget!$D$11,Budget!$B$11+Budget!$B$12*(7-Budget!$D$11),0)",180000
+J36,"=IF(8>=Budget!$D$11,Budget!$B$11+Budget!$B$12*(8-Budget!$D$11),0)",195000
+K36,"=IF(9>=Budget!$D$11,Budget!$B$11+Budget!$B$12*(9-Budget!$D$11),0)",210000
+L36,"=IF(10>=Budget!$D$11,Budget!$B$11+Budget!$B$12*(10-Budget!$D$11),0)",225000
+M36,"=IF(11>=Budget!$D$11,Budget!$B$11+Budget!$B$12*(11-Budget!$D$11),0)",240000
+N36,"=IF(12>=Budget!$D$11,Budget!$B$11+Budget!$B$12*(12-Budget!$D$11),0)",255000
+A37,,   Kohorta 2 — klient získaný v dubnu
+C37,,0
+D37,,0
+E37,,0
+F37,,100000
+G37,,115000
+H37,,130000
+I37,"=IF(7>=Budget!$E$11,Budget!$B$11+Budget!$B$12*(7-Budget!$E$11),0)",135000
+J37,"=IF(8>=Budget!$E$11,Budget!$B$11+Budget!$B$12*(8-Budget!$E$11),0)",150000
+K37,"=IF(9>=Budget!$E$11,Budget!$B$11+Budget!$B$12*(9-Budget!$E$11),0)",165000
+L37,"=IF(10>=Budget!$E$11,Budget!$B$11+Budget!$B$12*(10-Budget!$E$11),0)",180000
+M37,"=IF(11>=Budget!$E$11,Budget!$B$11+Budget!$B$12*(11-Budget!$E$11),0)",195000
+N37,"=IF(12>=Budget!$E$11,Budget!$B$11+Budget!$B$12*(12-Budget!$E$11),0)",210000
+A38,,   Kohorta 3 — plán: nový klient od listopadu
+C38,,0
+D38,,0
+E38,,0
+F38,,0
+G38,,0
+H38,,0
+I38,"=IF(7>=Budget!$F$11,Budget!$B$11+Budget!$B$12*(7-Budget!$F$11),0)",0
+J38,"=IF(8>=Budget!$F$11,Budget!$B$11+Budget!$B$12*(8-Budget!$F$11),0)",0
+K38,"=IF(9>=Budget!$F$11,Budget!$B$11+Budget!$B$12*(9-Budget!$F$11),0)",0
+L38,"=IF(10>=Budget!$F$11,Budget!$B$11+Budget!$B$12*(10-Budget!$F$11),0)",0
+M38,"=IF(11>=Budget!$F$11,Budget!$B$11+Budget!$B$12*(11-Budget!$F$11),0)",90000
+N38,"=IF(12>=Budget!$F$11,Budget!$B$11+Budget!$B$12*(12-Budget!$F$11),0)",105000
+A39,,   Kohorta 4 — rezerva (nevyužito)
+C39,,0
+D39,,0
+E39,,0
+F39,,0
+G39,,0
+H39,,0
+I39,,0
+J39,,0
+K39,,0
+L39,,0
+M39,,0
+N39,,0
+A40,,Výnos C — noví klienti celkem (Kč)
+C40,=SUM(C36:C39),90000
+D40,=SUM(D36:D39),105000
+E40,=SUM(E36:E39),125000
+F40,=SUM(F36:F39),240000
+G40,=SUM(G36:G39),270000
+H40,=SUM(H36:H39),295000
+I40,=SUM(I36:I39),315000
+J40,=SUM(J36:J39),345000
+K40,=SUM(K36:K39),375000
+L40,=SUM(L36:L39),405000
+M40,=SUM(M36:M39),525000
+N40,=SUM(N36:N39),570000
+P40,=SUM(C40:N40),3660000
+A42,,CELKOVÉ TRŽBY (Kč)
+C42,=C29+C33+C40,2950000
+D42,=D29+D33+D40,2935000
+E42,=E29+E33+E40,2990000
+F42,=F29+F33+F40,2990000
+G42,=G29+G33+G40,3050000
+H42,=H29+H33+H40,3105000
+I42,=I29+I33+I40,3461620.21977548
+J42,=J29+J33+J40,3553245.03785731
+K42,=K29+K33+K40,3645409.93861445
+L42,=L29+L33+L40,3738118.78225322
+M42,=M29+M33+M40,3921375.45407992
+N42,=N29+N33+N40,4030183.86465532
+P42,=SUM(C42:N42),40369953.2972357
+A44,,Náklady celkem (Kč)
+C44,,2850000
+D44,,2856000
+E44,,2863000
+F44,,2870000
+G44,,2877000
+H44,"=SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,1)=""5"")*'Deník 06-2026'!$G$5:$G$53)",2842540
+I44,=Vstupy!$B$13,2862500
+J44,=Vstupy!$B$13,2862500
+K44,=Vstupy!$B$13,2862500
+L44,=Vstupy!$B$13,2862500
+M44,=Vstupy!$B$13,2862500
+N44,=Vstupy!$B$13,2862500
+P44,=SUM(C44:N44),34333540
+A45,,HRUBÝ VÝSLEDEK (tržby − náklady)
+C45,=C42-C44,100000
+D45,=D42-D44,79000
+E45,=E42-E44,127000
+F45,=F42-F44,120000
+G45,=G42-G44,173000
+H45,=H42-H44,262460
+I45,=I42-I44,599120.219775484
+J45,=J42-J44,690745.037857306
+K45,=K42-K44,782909.938614452
+L45,=L42-L44,875618.782253223
+M45,=M42-M44,1058875.45407992
+N45,=N42-N44,1167683.86465532
+P45,=SUM(C45:N45),6036413.2972357
+A46,,Marže
+C46,=C45/C42,0.0338983050847458
+D46,=D45/D42,0.0269165247018739
+E46,=E45/E42,0.0424749163879599
+F46,=F45/F42,0.0401337792642141
+G46,=G45/G42,0.0567213114754098
+H46,=H45/H42,0.0845281803542673
+I46,=I45/I42,0.173075086733328
+J46,=J45/J42,0.194398368392246
+K46,=K45/K42,0.214765952745501
+L46,=L45/L42,0.234240491877956
+M46,=M45/M42,0.270026542084418
+N46,=N45/N42,0.289734638386079
+P46,=P45/P42,0.149527378760902
+A47,,Kontrola: tržby > náklady?
+C47,"=IF(C42>C44,""✓"",""✗ POZOR"")",✓
+D47,"=IF(D42>D44,""✓"",""✗ POZOR"")",✓
+E47,"=IF(E42>E44,""✓"",""✗ POZOR"")",✓
+F47,"=IF(F42>F44,""✓"",""✗ POZOR"")",✓
+G47,"=IF(G42>G44,""✓"",""✗ POZOR"")",✓
+H47,"=IF(H42>H44,""✓"",""✗ POZOR"")",✓
+I47,"=IF(I42>I44,""✓"",""✗ POZOR"")",✓
+J47,"=IF(J42>J44,""✓"",""✗ POZOR"")",✓
+K47,"=IF(K42>K44,""✓"",""✗ POZOR"")",✓
+L47,"=IF(L42>L44,""✓"",""✗ POZOR"")",✓
+M47,"=IF(M42>M44,""✓"",""✗ POZOR"")",✓
+N47,"=IF(N42>N44,""✓"",""✗ POZOR"")",✓
+A49,,Poznámky:
+A50,,"• Blok A rozpadlý na 5 klientů: v ACT jsou hodnoty per klient skutečnost z měsíčních výkazů (modře), v PLÁNU se tahají přímo z Budgetu (zelené) — Budget, Rozpad i Cash-flow tak mají identickou prognózu."
+A51,,• Sazka je plánově největší (40 %); v ACT je vidět reálné kolísání — v červnu ji přefakturovala Beta Ops (sedí s deníkem a dimenzí Klient na Pohledu per hra). Přesně takové odchylky komentovat v měsíčním reportu.
+A52,,• Konzistence s účetnictvím: červnové celkové tržby (3 105 000 Kč) sedí na účty 602 v deníku; červnové náklady se tahají vzorcem z deníku.
+A53,,"• Kohorty: nový klient odebírá 1–2 hry měsíčně — jeho výnos od akvizice POKRAČUJE a měsíčně ROSTE po celý rok. Měsíce akvizice jsou drivery v Budgetu (D11:F11): aktuálně leden a duben (ACT), listopad (plán) — 1× za ~půl roku dle zadání. Do recurring báze A kohorta přechází až při ročním překlopení budgetu."
+A54,,"• Tržby převyšují náklady v každém měsíci — kontrolní řádek dole. Rozdíl mezi ACT červnem a plánovým červencem (GGR/hra, blok B) je odchylka skutečnosti od závazného budgetu, ne chyba modelu — dle pravidla rolling forecastu po 3 měsících aktualizovat drivery."

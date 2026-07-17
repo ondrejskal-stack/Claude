@@ -1,0 +1,39 @@
+radek,A,B,C,D,E
+1,OBRATOVÁ PŘEDVAHA — ČERVEN 2026,,,,
+2,Počítáno vzorci (SUMIF) přímo z deníku — při změně deníku se přepočítá.,,,,
+4,Účet,Název,Obrat MD (Kč),Obrat DAL (Kč),Saldo MD−DAL (Kč)
+5,073.100,Oprávky k software (aktivované hry),0,55000,-55000
+6,221.100,Bankovní účet CZK,2142650,914870,1227780
+7,311.100,Odběratelé — tuzemsko,1530650,1191850,338800
+8,311.200,Odběratelé — EU / zahraničí,1840000,950000,890000
+9,321.100,Dodavatelé,261670,2237670,-1976000
+10,331.100,Zaměstnanci — mzdy,430880,430000,880
+11,336.100,Sociální pojištění,150000,137170,12830
+12,336.200,Zdravotní pojištění,60000,58050,1950
+13,342.100,Záloha na daň z příjmů ze mzdy,47000,48000,-1000
+14,343.100,DPH na vstupu (tuzemsko),26670,0,26670
+15,343.200,DPH na vstupu — reverse charge,30870,0,30870
+16,343.500,DPH na výstupu,62000,296520,-234520
+17,501.100,Spotřeba — drobný HW a materiál,24000,0,24000
+18,518.100,Nájemné a energie,85000,0,85000
+19,518.300,Cloud a hosting,62000,0,62000
+20,518.310,SW licence a nástroje,45000,0,45000
+21,518.330,"Účetní, právní a admin. služby",18000,0,18000
+22,518.510,Subdodávky — vývoj (IČO programátoři),1170000,0,1170000
+23,518.520,Subdodávky — grafika (IČO grafici),455000,0,455000
+24,518.530,Subdodávky — ops/devops (IČO),312000,0,312000
+25,518.540,Certifikace a testování her,40000,0,40000
+26,521.200,"Mzdy HPP — režie (mgmt, backoffice)",430000,0,430000
+27,524.100,Zákonné SP — zaměstnavatel,106640,0,106640
+28,524.200,Zákonné ZP — zaměstnavatel,38700,0,38700
+29,551.100,Odpisy dlouhodobého nehmotného majetku,55000,0,55000
+30,568.100,Bankovní poplatky,1200,0,1200
+31,602.101,"Tržby — licence her, tuzemsko",0,1265000,-1265000
+32,602.201,"Tržby — licence her, EU/zahraničí (RC)",0,1840000,-1840000
+33,662.100,Úroky z bankovního účtu,0,800,-800
+34,,CELKEM (kontrola MD = DAL),9424930,9424930,0
+36,RYCHLÝ MĚSÍČNÍ POHLED (z předvahy):,,,,
+37,Výnosy (60x),3105800,,,
+38,Náklady (50x–56x),2842540,,,
+39,Výsledek měsíce,263260,,,
+40,Pozn.: Výsledek jednoho ukázkového měsíce; obsahuje i nepeněžní amortizaci her (551).,,,,

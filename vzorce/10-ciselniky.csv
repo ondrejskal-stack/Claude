@@ -1,0 +1,135 @@
+bunka,vzorec,vypoctena_hodnota
+A1,,ČÍSELNÍKY — MASTER DATA PRO REPORTING
+A2,,"Jednotné ID klienta a hry používají všechny listy (deník, portfolio, budget, pohled per hra). Nový klient / hra se zakládá VÝHRADNĚ zde."
+A4,,KLIENTI
+A5,,ID klienta
+B5,,Název
+C5,,Země
+D5,,Režim DPH
+E5,,Stav
+A6,,KL-001
+B6,,Sazka a.s.
+C6,,CZ
+D6,,tuzemsko 21 %
+E6,,aktivní — největší klient
+A7,,KL-002
+B7,,Beta Ops Ltd.
+C7,,Malta
+D7,,reverse charge EU
+E7,,aktivní
+A8,,KL-003
+B8,,Gama s.r.o.
+C8,,SK
+D8,,reverse charge EU
+E8,,aktivní
+A9,,KL-004
+B9,,Delta Bet GmbH
+C9,,AT
+D9,,reverse charge EU
+E9,,aktivní
+A10,,KL-005
+B10,,Epsilon Play s.r.o.
+C10,,CZ
+D10,,tuzemsko 21 %
+E10,,aktivní
+A11,,KL-006
+B11,,Zeta Lottery Ltd.
+C11,,Malta
+D11,,reverse charge EU
+E11,,"aktivní — nový klient (leden 2026, kohorta 1)"
+A12,,KL-007
+B12,,Éta Gaming Kft.
+C12,,HU
+D12,,reverse charge EU
+E12,,"aktivní — nový klient (duben 2026, kohorta 2)"
+A15,,HRY
+A16,,ID hry
+B16,,Název
+C16,,Release
+D16,,Stav
+E16,,Pozn.
+A17,,HRA-2022-003
+B17,,Stříbrný důl
+C17,,2022 Q3
+D17,,živá
+E17,,"veterán, dlouhý chvost"
+A18,,HRA-2022-007
+B18,,Sedmičky retro
+C18,,2022 Q4
+D18,,živá
+A19,,HRA-2023-002
+B19,,Měsíční brána
+C19,,2023 Q1
+D19,,vyřazení — kandidát
+E19,,bust
+A20,,HRA-2023-011
+B20,,Kouzelný mlýn
+C20,,2023 Q2
+D20,,živá
+E20,,hit portfolia
+A21,,HRA-2023-024
+B21,,Perly Vltavy
+C21,,2023 Q4
+D21,,živá
+E21,,pomalý náběh
+A22,,HRA-2024-004
+B22,,Ledová jeskyně
+C22,,2024 Q1
+D22,,vyřazení — kandidát
+E22,,bust
+A23,,HRA-2024-019
+B23,,Dračí poklad
+C23,,2024 Q3
+D23,,živá
+E23,,sledovat — survivor
+A24,,HRA-2025-006
+B24,,Zlaté klasy
+C24,,2025 Q1
+D24,,živá
+A25,,HRA-2025-013
+B25,,Ohnivé ovoce
+C25,,2025 Q2
+D25,,živá
+E25,,rostoucí hvězda
+A26,,HRA-2025-027
+B26,,Noční Praha
+C26,,2025 Q4
+D26,,živá
+E26,,v náběhu
+A27,,HRA-2024-003
+B27,,Zlatá sedma
+C27,,2024 Q2
+D27,,živá — top titul
+E27,,u KL-003
+A28,,HRA-2025-008
+B28,,Kniha faraona
+C28,,2025 Q1
+D28,,živá — top titul
+E28,,u KL-001 a KL-002
+A29,,HRA-2025-019
+B29,,Ovocný expres
+C29,,2025 Q3
+D29,,živá
+E29,,u KL-002
+A30,,HRA-2026-012
+B30,,Vikingská plavba
+C30,,2026 Q1
+D30,,živá
+E30,,"nově certifikovaná, u KL-001"
+A31,,HRA-2026-014
+B31,,Rubínové srdce
+C31,,—
+D31,,ve vývoji
+A32,,HRA-2026-015
+B32,,Pouštní bouře
+C32,,—
+D32,,ve vývoji
+A33,,HRA-2026-016
+B33,,Safari štěstí
+C33,,—
+D33,,ve vývoji
+A34,,LOC-2026-031
+B34,,Kniha faraona — DE
+C34,,—
+D34,,lokalizace ve vývoji
+A36,,"Konvence ID: HRA-RRRR-ČČČ, LOC-RRRR-ČČČ, KL-ČČČ. Portfolio zobrazuje ukázkový výběr 10 her z ~65 živých; top tituly z deníku jsou v číselníku také. V červnovém deníku fakturovalo všech 7 aktivních klientů (KL-001 až KL-007)."

@@ -1,0 +1,167 @@
+bunka,vzorec,vypoctena_hodnota
+A1,,CASH-FLOW PROJEKCE ČERVENEC–PROSINEC 2026 — NAVAZUJE NA PLÁN (ROZPAD TRŽEB)
+A2,,Tržby se tahají přímo z plánových měsíců listu Rozpad tržeb 2026 (žádný vlastní model — jeden zdroj pravdy). Inkasa = fakturace posunutá o DSO; faktury jsou placené do měsíce.
+A4,,Hotovost k 1. 6. 2026 (Kč) — používá i Výkaz CF
+B4,,6000000
+A5,,Čistý peněžní tok června (z Výkazu CF)
+B5,='Výkaz CF 06-2026'!C26,1227780
+A6,,Hotovost k 1. 7. 2026 — start projekce
+B6,=B4+B5,7227780
+A7,,DSO — posun inkasa (měsíce)
+B7,,1
+A8,,DPH — kvartální platba (Kč)
+B8,,550000
+A10,,Položka
+C10,,Červenec
+D10,,Srpen
+E10,,Září
+F10,,Říjen
+G10,,Listopad
+H10,,Prosinec
+A11,,Měsíc č.
+C11,,7
+D11,,8
+E11,,9
+F11,,10
+G11,,11
+H11,,12
+A13,,Tržby A — royalty z GGR (stávající klienti × portfolio)
+C13,='Rozpad tržeb 2026'!I29,3046620.21977548
+D13,='Rozpad tržeb 2026'!J29,3108245.03785731
+E13,='Rozpad tržeb 2026'!K29,3170409.93861445
+F13,='Rozpad tržeb 2026'!L29,3233118.78225322
+G13,='Rozpad tržeb 2026'!M29,3296375.45407992
+H13,='Rozpad tržeb 2026'!N29,3360183.86465532
+A14,,Tržby B — nové portfolio u stávajících
+C14,='Rozpad tržeb 2026'!I33,100000
+D14,='Rozpad tržeb 2026'!J33,100000
+E14,='Rozpad tržeb 2026'!K33,100000
+F14,='Rozpad tržeb 2026'!L33,100000
+G14,='Rozpad tržeb 2026'!M33,100000
+H14,='Rozpad tržeb 2026'!N33,100000
+A15,,Tržby C — noví klienti (kohorty)
+C15,='Rozpad tržeb 2026'!I40,315000
+D15,='Rozpad tržeb 2026'!J40,345000
+E15,='Rozpad tržeb 2026'!K40,375000
+F15,='Rozpad tržeb 2026'!L40,405000
+G15,='Rozpad tržeb 2026'!M40,525000
+H15,='Rozpad tržeb 2026'!N40,570000
+A16,,TRŽBY CELKEM (fakturace dle plánu)
+C16,=SUM(C13:C15),3461620.21977548
+D16,=SUM(D13:D15),3553245.03785731
+E16,=SUM(E13:E15),3645409.93861445
+F16,=SUM(F13:F15),3738118.78225322
+G16,=SUM(G13:G15),3921375.45407992
+H16,=SUM(H13:H15),4030183.86465532
+A17,,Inkasa (fakturace posunutá o DSO)
+C17,"=INDEX('Rozpad tržeb 2026'!$C$42:$N$42,1,C$11-$B$7)",3105000
+D17,"=INDEX('Rozpad tržeb 2026'!$C$42:$N$42,1,D$11-$B$7)",3461620.21977548
+E17,"=INDEX('Rozpad tržeb 2026'!$C$42:$N$42,1,E$11-$B$7)",3553245.03785731
+F17,"=INDEX('Rozpad tržeb 2026'!$C$42:$N$42,1,F$11-$B$7)",3645409.93861445
+G17,"=INDEX('Rozpad tržeb 2026'!$C$42:$N$42,1,G$11-$B$7)",3738118.78225322
+H17,"=INDEX('Rozpad tržeb 2026'!$C$42:$N$42,1,H$11-$B$7)",3921375.45407992
+A18,,Náklady na prodej a marketing
+C18,=-Vstupy!$D$64,-183500
+D18,=-Vstupy!$D$64,-183500
+E18,=-Vstupy!$D$64,-183500
+F18,=-Vstupy!$D$64,-183500
+G18,=-Vstupy!$D$64,-183500
+H18,=-Vstupy!$D$64,-183500
+A19,,Náklady na vývoj
+C19,=-Vstupy!$D$63,-1807000
+D19,=-Vstupy!$D$63,-1807000
+E19,=-Vstupy!$D$63,-1807000
+F19,=-Vstupy!$D$63,-1807000
+G19,=-Vstupy!$D$63,-1807000
+H19,=-Vstupy!$D$63,-1807000
+A20,,"Správní režie (mzdy administrativy, finance, nájem)"
+C20,=-Vstupy!$D$66,-560000
+D20,=-Vstupy!$D$66,-560000
+E20,=-Vstupy!$D$66,-560000
+F20,=-Vstupy!$D$66,-560000
+G20,=-Vstupy!$D$66,-560000
+H20,=-Vstupy!$D$66,-560000
+A21,,Náklady na IT ops
+C21,=-Vstupy!$D$65,-312000
+D21,=-Vstupy!$D$65,-312000
+E21,=-Vstupy!$D$65,-312000
+F21,=-Vstupy!$D$65,-312000
+G21,=-Vstupy!$D$65,-312000
+H21,=-Vstupy!$D$65,-312000
+A22,,"Odpisy software (her) — nepeněžní, přičteny zpět (+)"
+C22,=Vstupy!$E$47,55000
+D22,=Vstupy!$E$47,55000
+E22,=Vstupy!$E$47,55000
+F22,=Vstupy!$E$47,55000
+G22,=Vstupy!$E$47,55000
+H22,=Vstupy!$E$47,55000
+A23,,DPH (kvartálně)
+C23,"=-IF(MOD(C$11,3)=0,$B$8,0)",0
+D23,"=-IF(MOD(D$11,3)=0,$B$8,0)",0
+E23,"=-IF(MOD(E$11,3)=0,$B$8,0)",-550000
+F23,"=-IF(MOD(F$11,3)=0,$B$8,0)",0
+G23,"=-IF(MOD(G$11,3)=0,$B$8,0)",0
+H23,"=-IF(MOD(H$11,3)=0,$B$8,0)",-550000
+A24,,PENĚŽNÍ VÝDAJE Z PROVOZNÍ ČINNOSTI CELKEM
+C24,=SUM(C18:C23),-2807500
+D24,=SUM(D18:D23),-2807500
+E24,=SUM(E18:E23),-3357500
+F24,=SUM(F18:F23),-2807500
+G24,=SUM(G18:G23),-2807500
+H24,=SUM(H18:H23),-3357500
+A25,,PROVOZNÍ CASH FLOW (inkasa − provozní výdaje)
+C25,=C17+C24,297500
+D25,=D17+D24,654120.219775484
+E25,=E17+E24,195745.037857306
+F25,=F17+F24,837909.938614452
+G25,=G17+G24,930618.782253223
+H25,=H17+H24,563875.454079915
+A26,,Investiční výdaje — aktivace / nákup software a technologií (CAPEX)
+C26,,-120000
+D26,,0
+E26,,0
+F26,,-80000
+G26,,0
+H26,,0
+A27,,CASH FLOW Z INVESTIČNÍ ČINNOSTI
+C27,=C26,-120000
+D27,=D26,0
+E27,=E26,0
+F27,=F26,-80000
+G27,=G26,0
+H27,=H26,0
+A28,,Čistý peněžní tok (provozní + investiční)
+C28,=C25+C27,177500
+D28,=D25+D27,654120.219775484
+E28,=E25+E27,195745.037857306
+F28,=F25+F27,757909.938614452
+G28,=G25+G27,930618.782253223
+H28,=H25+H27,563875.454079915
+A29,,KONEČNÁ HOTOVOST
+C29,=$B$6+C28,7405280
+D29,=C29+D28,8059400.21977548
+E29,=D29+E28,8255145.25763279
+F29,=E29+F28,9013055.19624724
+G29,=F29+G28,9943673.97850047
+H29,=G29+H28,10507549.4325804
+A30,,Minimální polštář (3× fixní náklady)
+C30,=3*Vstupy!$B$13,8587500
+D30,=3*Vstupy!$B$13,8587500
+E30,=3*Vstupy!$B$13,8587500
+F30,=3*Vstupy!$B$13,8587500
+G30,=3*Vstupy!$B$13,8587500
+H30,=3*Vstupy!$B$13,8587500
+A31,,Status
+C31,"=IF(C29>=C30,""OK"",""POD POLŠTÁŘEM!"")",POD POLŠTÁŘEM!
+D31,"=IF(D29>=D30,""OK"",""POD POLŠTÁŘEM!"")",POD POLŠTÁŘEM!
+E31,"=IF(E29>=E30,""OK"",""POD POLŠTÁŘEM!"")",POD POLŠTÁŘEM!
+F31,"=IF(F29>=F30,""OK"",""POD POLŠTÁŘEM!"")",OK
+G31,"=IF(G29>=G30,""OK"",""POD POLŠTÁŘEM!"")",OK
+H31,"=IF(H29>=H30,""OK"",""POD POLŠTÁŘEM!"")",OK
+A33,,Poznámky:
+A34,,• Struktura odpovídá výkazu CF: PROVOZNÍ část (funkční výdaje + odpisy zpět + DPH — DPH je provozní položka) a INVESTIČNÍ část (CAPEX) odděleně; čistý tok = součet.
+A35,,• Tržby projekce = plánové měsíce z Rozpadu tržeb (= Budget); inkasa s DSO 1 měsíc: červenec inkasuje červnovou fakturaci (3 105 000 Kč z deníku).
+A36,,"• Odpisy = amortizace aktivovaných her (software, 48 měs.) — v nákladech ano, ve výdajích ne, proto se přičítají zpět; výdajem jsou skutečné investice (CAPEX)."
+A37,,• Start projekce = hotovost k 1. 6. + skutečný červnový tok z Výkazu CF — projekce navazuje na účetnictví.
+A38,,• Zjednodušení: inkasa bez DPH (u tuzemských klientů DPH přijde a odteče — kvartální odhad 550 tis. odpovídá tuzemské fakturaci Sazka + Epsilon); model je před daní z příjmů PO (21 %).
+A39,,"• Stress test: snižte podíl Sazky v Budgetu, zvyšte DSO nebo CAPEX a sledujte status proti polštáři."
