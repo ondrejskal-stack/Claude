@@ -1,0 +1,25 @@
+radek,A,B,C,D,E
+1,PROJEKTOVÝ POHLED — CO Z DENÍKU VYČTEME PER HRA (červen 2026),,,,
+2,Automaticky vzorci (SUMIFS) z deníku podle dimenze Zakázka. Přesně takto vzniká projektové P&L ve finančním modelu.,,,,
+4,Zakázka,Přímé náklady z deníku (Kč),Tržby z deníku (Kč),Poznámka,Název (číselník)
+5,HRA-2024-003,0,260000,v provozu,Zlatá sedma
+6,HRA-2025-008,0,1320000,v provozu u 2 odběratelů,Kniha faraona
+7,HRA-2025-019,0,665000,v provozu,Ovocný expres
+8,HRA-2026-012,40000,565000,v provozu + nová certifikace,Vikingská plavba
+9,HRA-2026-014,741000,0,ve vývoji — zatím jen náklady,Rubínové srdce
+10,HRA-2026-015,351000,0,ve vývoji,Pouštní bouře
+11,HRA-2026-016,182000,0,ve vývoji,—
+12,LOC-2026-031,351000,0,lokalizace do němčiny,—
+14,"K přímým nákladům z deníku (IČO fakturace vývoje, grafiky a certifikace s kódem hry) se v manažerském P&L přičítá už jen režijní přirážka z listu Vstupy — mzdy vývoje jsou přímo v IČO fakturách.",,,,
+16,VÝNOSY PER KLIENT — ČERVEN 2026 (dle dimenze Klient v deníku),,,,
+17,ID klienta,Název,Tržby (Kč),,
+18,KL-001,Sazka a.s.,985000,,
+19,KL-002,Beta Ops Ltd.,1000000,,
+20,KL-003,Gama s.r.o.,260000,,
+21,KL-004,Delta Bet GmbH,285000,,
+22,KL-005,Epsilon Play s.r.o.,280000,,
+23,KL-006,Zeta Lottery Ltd.,165000,,
+24,KL-007,Éta Gaming Kft.,130000,,
+25,Celkem,,3105000,,
+27,Koncentrace: podíl největšího klienta na tržbách měsíce,,0.322061191626409,,
+28,Pozn.: fakturace per klient sedí na klientský rozpad bloku A + B (Beta) + kohorty C na listu Rozpad tržeb.,,,,

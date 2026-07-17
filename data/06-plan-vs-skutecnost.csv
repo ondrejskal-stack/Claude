@@ -1,0 +1,19 @@
+radek,A,B,C,D,E,F,G
+1,PLÁN vs. SKUTEČNOST — ČERVEN 2026,,,,,,
+2,Plán = Budget 2026 (roční plán) pro zvolený měsíc a plánované náklady z listu Vstupy. Skutečnost = vzorci přímo z účetního deníku.,,,,,,
+4,Srovnávaný měsíc budgetu (1–12),6,,,,,
+5,Tolerance odchylky pro semafor,0.1,,,,,
+7,Položka,Plán (Kč),Skutečnost (Kč),Odchylka (Kč),Odchylka (%),Semafor,Komentář (příklad)
+8,Výnosy — licence her,3370531.6491091,3105000,-265531.649109099,-0.0787803458778631,OK,"Hlavní odchylka: GGR na hru pod plánem — sledovat 3 měsíce, pak aktualizovat driver v Budgetu"
+9,Ostatní výnosy (úroky),0,800,800,,—,
+10,VÝNOSY CELKEM,3370531.6491091,3105800,-264731.649109099,-0.0785429945982181,OK,
+11,Osobní náklady a fakturace IČO (521 + 524 + 518.51–53),2517500,2512340,-5160,-0.00204965243296922,OK,"Drží se plánu — fakturace IČO i mzdy režie jsou fixní, drobný rozdíl = zaokrouhlení paušálů"
+12,"Ostatní režijní náklady (nájem, cloud, SW, služby…)",345000,330200,-14800,-0.0428985507246377,OK,Mírně pod plánem
+13,NÁKLADY CELKEM,2862500,2842540,-19960,-0.00697292576419214,OK,
+14,EBITDA / VH PŘED ZDANĚNÍM,508031.649109099,263260,-244771.649109099,-0.481803937881309,⚠ mimo toleranci,Celá odchylka jde z výnosů — náklady jsou pod kontrolou
+17,Jak s listem pracovat:,,,,,,
+18,• Odchylku VŽDY rozkládat: kolik jde z výnosů (objem × mix her × noví odběratelé) a kolik z nákladů. U této firmy budou náklady skoro vždy na plánu — příběh měsíce je ve výnosech.,,,,,,
+19,• Detail výnosové odchylky per hra: list Pohled per hra (skutečnost z deníku) proti klasifikaci na listu Portfolio. Budget záměrně neplánuje výnos konkrétní hry — plánuje portfolio (medián × počet releasů).,,,,,,
+20,• Odchylka EBITDA ≠ odchylka hotovosti — dopad do peněz ukazuje Výkaz CF 06-2026 (pracovní kapitál) a projekce na listu Cash-flow 6M.,,,,,,
+21,• Tento list = řádek D+10 v harmonogramu uzávěrky: komentář odchylek do měsíčního reporting packu. Komentáře ve sloupci G přepisujte každý měsíc vlastními.,,,,,,
+22,"• Pokud se skutečnost systematicky odchyluje 3+ měsíce stejným směrem, neopravujte komentář, ale drivery Budgetu (GGR na hru, tempo nasazování, podíly klientů) — rolling forecast.",,,,,,

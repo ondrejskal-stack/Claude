@@ -1,0 +1,165 @@
+bunka,vzorec,vypoctena_hodnota
+A1,,OBRATOVÁ PŘEDVAHA — ČERVEN 2026
+A2,,Počítáno vzorci (SUMIF) přímo z deníku — při změně deníku se přepočítá.
+A4,,Účet
+B4,,Název
+C4,,Obrat MD (Kč)
+D4,,Obrat DAL (Kč)
+E4,,Saldo MD−DAL (Kč)
+A5,,073.100
+B5,,Oprávky k software (aktivované hry)
+C5,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A5,'Deník 06-2026'!$G$5:$G$53)",0
+D5,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A5,'Deník 06-2026'!$G$5:$G$53)",55000
+E5,=C5-D5,-55000
+A6,,221.100
+B6,,Bankovní účet CZK
+C6,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A6,'Deník 06-2026'!$G$5:$G$53)",2142650
+D6,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A6,'Deník 06-2026'!$G$5:$G$53)",914870
+E6,=C6-D6,1227780
+A7,,311.100
+B7,,Odběratelé — tuzemsko
+C7,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A7,'Deník 06-2026'!$G$5:$G$53)",1530650
+D7,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A7,'Deník 06-2026'!$G$5:$G$53)",1191850
+E7,=C7-D7,338800
+A8,,311.200
+B8,,Odběratelé — EU / zahraničí
+C8,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A8,'Deník 06-2026'!$G$5:$G$53)",1840000
+D8,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A8,'Deník 06-2026'!$G$5:$G$53)",950000
+E8,=C8-D8,890000
+A9,,321.100
+B9,,Dodavatelé
+C9,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A9,'Deník 06-2026'!$G$5:$G$53)",261670
+D9,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A9,'Deník 06-2026'!$G$5:$G$53)",2237670
+E9,=C9-D9,-1976000
+A10,,331.100
+B10,,Zaměstnanci — mzdy
+C10,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A10,'Deník 06-2026'!$G$5:$G$53)",430880
+D10,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A10,'Deník 06-2026'!$G$5:$G$53)",430000
+E10,=C10-D10,880
+A11,,336.100
+B11,,Sociální pojištění
+C11,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A11,'Deník 06-2026'!$G$5:$G$53)",150000
+D11,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A11,'Deník 06-2026'!$G$5:$G$53)",137170
+E11,=C11-D11,12830
+A12,,336.200
+B12,,Zdravotní pojištění
+C12,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A12,'Deník 06-2026'!$G$5:$G$53)",60000
+D12,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A12,'Deník 06-2026'!$G$5:$G$53)",58050
+E12,=C12-D12,1950
+A13,,342.100
+B13,,Záloha na daň z příjmů ze mzdy
+C13,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A13,'Deník 06-2026'!$G$5:$G$53)",47000
+D13,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A13,'Deník 06-2026'!$G$5:$G$53)",48000
+E13,=C13-D13,-1000
+A14,,343.100
+B14,,DPH na vstupu (tuzemsko)
+C14,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A14,'Deník 06-2026'!$G$5:$G$53)",26670
+D14,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A14,'Deník 06-2026'!$G$5:$G$53)",0
+E14,=C14-D14,26670
+A15,,343.200
+B15,,DPH na vstupu — reverse charge
+C15,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A15,'Deník 06-2026'!$G$5:$G$53)",30870
+D15,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A15,'Deník 06-2026'!$G$5:$G$53)",0
+E15,=C15-D15,30870
+A16,,343.500
+B16,,DPH na výstupu
+C16,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A16,'Deník 06-2026'!$G$5:$G$53)",62000
+D16,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A16,'Deník 06-2026'!$G$5:$G$53)",296520
+E16,=C16-D16,-234520
+A17,,501.100
+B17,,Spotřeba — drobný HW a materiál
+C17,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A17,'Deník 06-2026'!$G$5:$G$53)",24000
+D17,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A17,'Deník 06-2026'!$G$5:$G$53)",0
+E17,=C17-D17,24000
+A18,,518.100
+B18,,Nájemné a energie
+C18,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A18,'Deník 06-2026'!$G$5:$G$53)",85000
+D18,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A18,'Deník 06-2026'!$G$5:$G$53)",0
+E18,=C18-D18,85000
+A19,,518.300
+B19,,Cloud a hosting
+C19,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A19,'Deník 06-2026'!$G$5:$G$53)",62000
+D19,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A19,'Deník 06-2026'!$G$5:$G$53)",0
+E19,=C19-D19,62000
+A20,,518.310
+B20,,SW licence a nástroje
+C20,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A20,'Deník 06-2026'!$G$5:$G$53)",45000
+D20,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A20,'Deník 06-2026'!$G$5:$G$53)",0
+E20,=C20-D20,45000
+A21,,518.330
+B21,,"Účetní, právní a admin. služby"
+C21,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A21,'Deník 06-2026'!$G$5:$G$53)",18000
+D21,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A21,'Deník 06-2026'!$G$5:$G$53)",0
+E21,=C21-D21,18000
+A22,,518.510
+B22,,Subdodávky — vývoj (IČO programátoři)
+C22,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A22,'Deník 06-2026'!$G$5:$G$53)",1170000
+D22,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A22,'Deník 06-2026'!$G$5:$G$53)",0
+E22,=C22-D22,1170000
+A23,,518.520
+B23,,Subdodávky — grafika (IČO grafici)
+C23,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A23,'Deník 06-2026'!$G$5:$G$53)",455000
+D23,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A23,'Deník 06-2026'!$G$5:$G$53)",0
+E23,=C23-D23,455000
+A24,,518.530
+B24,,Subdodávky — ops/devops (IČO)
+C24,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A24,'Deník 06-2026'!$G$5:$G$53)",312000
+D24,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A24,'Deník 06-2026'!$G$5:$G$53)",0
+E24,=C24-D24,312000
+A25,,518.540
+B25,,Certifikace a testování her
+C25,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A25,'Deník 06-2026'!$G$5:$G$53)",40000
+D25,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A25,'Deník 06-2026'!$G$5:$G$53)",0
+E25,=C25-D25,40000
+A26,,521.200
+B26,,"Mzdy HPP — režie (mgmt, backoffice)"
+C26,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A26,'Deník 06-2026'!$G$5:$G$53)",430000
+D26,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A26,'Deník 06-2026'!$G$5:$G$53)",0
+E26,=C26-D26,430000
+A27,,524.100
+B27,,Zákonné SP — zaměstnavatel
+C27,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A27,'Deník 06-2026'!$G$5:$G$53)",106640
+D27,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A27,'Deník 06-2026'!$G$5:$G$53)",0
+E27,=C27-D27,106640
+A28,,524.200
+B28,,Zákonné ZP — zaměstnavatel
+C28,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A28,'Deník 06-2026'!$G$5:$G$53)",38700
+D28,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A28,'Deník 06-2026'!$G$5:$G$53)",0
+E28,=C28-D28,38700
+A29,,551.100
+B29,,Odpisy dlouhodobého nehmotného majetku
+C29,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A29,'Deník 06-2026'!$G$5:$G$53)",55000
+D29,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A29,'Deník 06-2026'!$G$5:$G$53)",0
+E29,=C29-D29,55000
+A30,,568.100
+B30,,Bankovní poplatky
+C30,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A30,'Deník 06-2026'!$G$5:$G$53)",1200
+D30,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A30,'Deník 06-2026'!$G$5:$G$53)",0
+E30,=C30-D30,1200
+A31,,602.101
+B31,,"Tržby — licence her, tuzemsko"
+C31,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A31,'Deník 06-2026'!$G$5:$G$53)",0
+D31,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A31,'Deník 06-2026'!$G$5:$G$53)",1265000
+E31,=C31-D31,-1265000
+A32,,602.201
+B32,,"Tržby — licence her, EU/zahraničí (RC)"
+C32,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A32,'Deník 06-2026'!$G$5:$G$53)",0
+D32,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A32,'Deník 06-2026'!$G$5:$G$53)",1840000
+E32,=C32-D32,-1840000
+A33,,662.100
+B33,,Úroky z bankovního účtu
+C33,"=SUMIF('Deník 06-2026'!$E$5:$E$53,A33,'Deník 06-2026'!$G$5:$G$53)",0
+D33,"=SUMIF('Deník 06-2026'!$F$5:$F$53,A33,'Deník 06-2026'!$G$5:$G$53)",800
+E33,=C33-D33,-800
+B34,,CELKEM (kontrola MD = DAL)
+C34,=SUM(C5:C33),9424930
+D34,=SUM(D5:D33),9424930
+E34,=C34-D34,0
+A36,,RYCHLÝ MĚSÍČNÍ POHLED (z předvahy):
+A37,,Výnosy (60x)
+B37,"=SUMPRODUCT((LEFT($A$5:$A$33,1)=""6"")*($D$5:$D$33-$C$5:$C$33))",3105800
+A38,,Náklady (50x–56x)
+B38,"=SUMPRODUCT((LEFT($A$5:$A$33,1)=""5"")*($C$5:$C$33-$D$5:$D$33))",2842540
+A39,,Výsledek měsíce
+B39,=B37-B38,263260
+A40,,Pozn.: Výsledek jednoho ukázkového měsíce; obsahuje i nepeněžní amortizaci her (551).

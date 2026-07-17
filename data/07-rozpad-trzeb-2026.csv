@@ -1,0 +1,41 @@
+radek,A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P
+1,ROZPAD TRŽEB 2026 — ACT (leden–červen) / PLÁN (červenec–prosinec),,,,,,,,,,,,,,,
+2,"Tři tržbové bloky (A/B/C), blok A rozpadlý na 5 klientů. V ACT je výnos per klient skutečnost z výkazů (modře); v PLÁNU se počítá podílem z Budgetu (zelené odkazy — jeden zdroj pravdy).",,,,,,,,,,,,,,,
+4,"Plán (červenec–prosinec) se tahá přímo z Budgetu 2026 — drivery (živé hry, GGR, sazba, podíly klientů) se nastavují VÝHRADNĚ tam. Jeden závazný plán, žádný paralelní model.",,,,,,,,,,,,,,,
+12,Položka,,Leden,Únor,Březen,Duben,Květen,Červen,Červenec,Srpen,Září,Říjen,Listopad,Prosinec,,Rok 2026
+13,Režim,,ACT,ACT,ACT,ACT,ACT,ACT,PLÁN,PLÁN,PLÁN,PLÁN,PLÁN,PLÁN,,
+14,KLÍČOVÉ PROVOZNÍ METRIKY,,,,,,,,,,,,,,,
+15,Aktivní B2B klienti — loterie/operátoři (kumulativně),,6,6,6,7,7,7,7,7,7,7,8,8,,
+16,Velikost portfolia — hry dostupné k licencování (kumulativně),,118,120,123,125,128,130,132.5,135,137.5,140,142.5,145,,
+17,Živé hry generující výnos (nasazené u operátorů),,60,61,62,63,64,65,66,67,68,69,70,71,,
+19,A.  STÁVAJÍCÍ KLIENTI × STÁVAJÍCÍ PORTFOLIO — ROYALTY Z GGR (rozpad na klienty),,,,,,,,,,,,,,,
+20,Živé hry generující výnos,,60,61,62,63,64,65,66,67,68,69,70,71,,
+21,Průměrný měsíční GGR na jednu živou hru (Kč),,466666.666666667,451639.344262295,455645.161290323,423015.873015873,423437.5,423846.153846154,461609.124208407,463917.169829449,466236.755678596,468567.939456989,470910.779154274,473265.333050045,,
+22,Implikovaný síťový GGR — celá síť her (Kč),,28000000,27550000,28250000,26650000,27100000,27550000,30466202.1977548,31082450.3785731,31704099.3861445,32331187.8225322,32963754.5407992,33601838.6465532,,
+23,Sazba royalty / licenčního poplatku studia,,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,,
+24,   KL-001 Sazka a.s.,,1120000,1100000,1110000,1050000,1060000,985000,1218648.08791019,1243298.01514292,1268163.97544578,1293247.51290129,1318550.18163197,1344073.54586213,,14110981.3188943
+25,   KL-002 Beta Ops Ltd.,,700000,690000,725000,680000,690000,945000,609324.043955097,621649.007571461,634081.987722891,646623.756450645,659275.090815983,672036.772931064,,8272990.65944714
+26,   KL-004 Delta Bet GmbH,,420000,405000,410000,395000,400000,285000,487459.235164078,497319.206057169,507265.590178312,517299.005160516,527420.072652787,537629.418344851,,5389392.52755771
+27,   KL-003 Gama s.r.o.,,280000,280000,300000,260000,280000,260000,365594.426373058,372989.404542877,380449.192633734,387974.253870387,395565.05448959,403222.063758638,,3965794.39566828
+28,   KL-005 Epsilon Play s.r.o.,,280000,280000,280000,280000,280000,280000,365594.426373058,372989.404542877,380449.192633734,387974.253870387,395565.05448959,403222.063758638,,3985794.39566828
+29,Výnos A — royalty z GGR celkem (Kč),,2800000,2755000,2825000,2665000,2710000,2755000,3046620.21977548,3108245.03785731,3170409.93861445,3233118.78225322,3296375.45407992,3360183.86465532,,35724953.2972357
+31,"B.  STÁVAJÍCÍ KLIENTI × NOVÉ PORTFOLIO — nové hry (30 ročně), náběh u stávajících",,,,,,,,,,,,,,,
+32,Nově nasazené nové hry u stávajících klientů (ks),,2,3,1,3,2,2,3,3,3,3,3,3,,
+33,Výnos B — stávající klienti × nové portfolio (Kč),,60000,75000,40000,85000,70000,55000,100000,100000,100000,100000,100000,100000,,985000
+35,C.  NOVÍ KLIENTI (NÁBĚH DLE KOHORT) — nový odběratel odebírá 1–2 hry měsíčně,,,,,,,,,,,,,,,
+36,   Kohorta 1 — klient získaný v lednu (výnos běží a roste celý rok),,90000,105000,125000,140000,155000,165000,180000,195000,210000,225000,240000,255000,,
+37,   Kohorta 2 — klient získaný v dubnu,,0,0,0,100000,115000,130000,135000,150000,165000,180000,195000,210000,,
+38,   Kohorta 3 — plán: nový klient od listopadu,,0,0,0,0,0,0,0,0,0,0,90000,105000,,
+39,   Kohorta 4 — rezerva (nevyužito),,0,0,0,0,0,0,0,0,0,0,0,0,,
+40,Výnos C — noví klienti celkem (Kč),,90000,105000,125000,240000,270000,295000,315000,345000,375000,405000,525000,570000,,3660000
+42,CELKOVÉ TRŽBY (Kč),,2950000,2935000,2990000,2990000,3050000,3105000,3461620.21977548,3553245.03785731,3645409.93861445,3738118.78225322,3921375.45407992,4030183.86465532,,40369953.2972357
+44,Náklady celkem (Kč),,2850000,2856000,2863000,2870000,2877000,2842540,2862500,2862500,2862500,2862500,2862500,2862500,,34333540
+45,HRUBÝ VÝSLEDEK (tržby − náklady),,100000,79000,127000,120000,173000,262460,599120.219775484,690745.037857306,782909.938614452,875618.782253223,1058875.45407992,1167683.86465532,,6036413.2972357
+46,Marže,,0.0338983050847458,0.0269165247018739,0.0424749163879599,0.0401337792642141,0.0567213114754098,0.0845281803542673,0.173075086733328,0.194398368392246,0.214765952745501,0.234240491877956,0.270026542084418,0.289734638386079,,0.149527378760902
+47,Kontrola: tržby > náklady?,,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,✓,,
+49,Poznámky:,,,,,,,,,,,,,,,
+50,"• Blok A rozpadlý na 5 klientů: v ACT jsou hodnoty per klient skutečnost z měsíčních výkazů (modře), v PLÁNU se tahají přímo z Budgetu (zelené) — Budget, Rozpad i Cash-flow tak mají identickou prognózu.",,,,,,,,,,,,,,,
+51,• Sazka je plánově největší (40 %); v ACT je vidět reálné kolísání — v červnu ji přefakturovala Beta Ops (sedí s deníkem a dimenzí Klient na Pohledu per hra). Přesně takové odchylky komentovat v měsíčním reportu.,,,,,,,,,,,,,,,
+52,• Konzistence s účetnictvím: červnové celkové tržby (3 105 000 Kč) sedí na účty 602 v deníku; červnové náklady se tahají vzorcem z deníku.,,,,,,,,,,,,,,,
+53,"• Kohorty: nový klient odebírá 1–2 hry měsíčně — jeho výnos od akvizice POKRAČUJE a měsíčně ROSTE po celý rok. Měsíce akvizice jsou drivery v Budgetu (D11:F11): aktuálně leden a duben (ACT), listopad (plán) — 1× za ~půl roku dle zadání. Do recurring báze A kohorta přechází až při ročním překlopení budgetu.",,,,,,,,,,,,,,,
+54,"• Tržby převyšují náklady v každém měsíci — kontrolní řádek dole. Rozdíl mezi ACT červnem a plánovým červencem (GGR/hra, blok B) je odchylka skutečnosti od závazného budgetu, ne chyba modelu — dle pravidla rolling forecastu po 3 měsících aktualizovat drivery.",,,,,,,,,,,,,,,

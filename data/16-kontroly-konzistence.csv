@@ -1,0 +1,23 @@
+radek,A,B,C,D,E
+1,KONTROLY KONZISTENCE — ŽIVÉ VAZBY MEZI LISTY,,,,
+2,"Všechny hodnoty musí být 0 (rozdíly), resp. 12 (počty měsíců). Sloupec Status vyhodnocuje automaticky — po jakékoli změně sešitu sem nahlédněte.",,,,
+4,#,Kontrola (co na co navazuje),Hodnota,Očekáváno,Status
+5,1,Vstupy: detail osobních nákladů = mzdová tabulka,0,0,✓ OK
+6,2,Vstupy: funkční členění = celkové fixní náklady,0,0,✓ OK
+7,3,Vstupy: fixní náklady = osobní + neosobní,0,0,✓ OK
+8,4,Kalkulace hry: plný náklad = přímý + režie (ze sazeb Vstupů),0,0,✓ OK
+9,5,"Deník: obrat MD = obrat DAL (předvaha, podvojnost)",0,0,✓ OK
+10,6,Výkaz CF: nepřímá metoda = skutečný pohyb na bank. účtu (221),0,0,✓ OK
+11,7,Rozpad tržeb: červnové tržby = účty 602 v deníku,0,0,✓ OK
+12,8,Rozpad tržeb: červnové náklady = účty 5xx v deníku,0,0,✓ OK
+13,9,"Rozpad tržeb: počet měsíců, kdy tržby > náklady",12,12,✓ OK
+14,10,Cash-flow 6M: tržby projekce = plán z Rozpadu (červenec),0,0,✓ OK
+15,11,Cash-flow 6M: funkční výdaje M1 = −fixní náklady Vstupy,0,0,✓ OK
+16,12,Budget: náklady celkem = fixní náklady Vstupy,0,0,✓ OK
+17,13,Budget: počet měsíců s kladným očekávaným ziskem,12,12,✓ OK
+18,14,Plán vs. skutečnost: plán výnosů = Budget (zvolený měsíc),0,0,✓ OK
+19,15,Plán vs. skutečnost: plán nákladů = fixní náklady Vstupy,0,0,✓ OK
+20,16,Uzávěrka: účetnictví vs. model (drobný rozdíl < 26 tis. = 1 %),-5160,±26 000,✓ OK
+22,17,Budget = Rozpad tržeb: plánové výnosy července shodné,0,0,✓ OK
+23,CELKOVÝ STAV SEŠITU,,✓ VŠE KONZISTENTNÍ,,
+25,"Logický tok sešitu: Vstupy (sazby, detailní rozpočet) → Kalkulace hry a Portfolio (náklady a payback her) → Budget (roční plán) → Rozpad tržeb (ACT+plán) → Cash-flow 6M (projekce) → Deník → Předvaha → Výkaz CF → Pohled per hra → Plán vs. skutečnost → Měsíční uzávěrka (proces).",,,,

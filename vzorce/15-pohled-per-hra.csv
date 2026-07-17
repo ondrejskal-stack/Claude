@@ -1,0 +1,79 @@
+bunka,vzorec,vypoctena_hodnota
+A1,,PROJEKTOVÝ POHLED — CO Z DENÍKU VYČTEME PER HRA (červen 2026)
+A2,,Automaticky vzorci (SUMIFS) z deníku podle dimenze Zakázka. Přesně takto vzniká projektové P&L ve finančním modelu.
+A4,,Zakázka
+B4,,Přímé náklady z deníku (Kč)
+C4,,Tržby z deníku (Kč)
+D4,,Poznámka
+E4,,Název (číselník)
+A5,,HRA-2024-003
+B5,"=SUMPRODUCT(('Deník 06-2026'!$I$5:$I$53=A5)*(LEFT('Deník 06-2026'!$E$5:$E$53,3)=""518"")*'Deník 06-2026'!$G$5:$G$53)",0
+C5,"=SUMPRODUCT(('Deník 06-2026'!$I$5:$I$53=A5)*(LEFT('Deník 06-2026'!$F$5:$F$53,3)=""602"")*'Deník 06-2026'!$G$5:$G$53)",260000
+D5,,v provozu
+E5,"=IFERROR(VLOOKUP(A5,Číselníky!$A$15:$B$32,2,0),""—"")",Zlatá sedma
+A6,,HRA-2025-008
+B6,"=SUMPRODUCT(('Deník 06-2026'!$I$5:$I$53=A6)*(LEFT('Deník 06-2026'!$E$5:$E$53,3)=""518"")*'Deník 06-2026'!$G$5:$G$53)",0
+C6,"=SUMPRODUCT(('Deník 06-2026'!$I$5:$I$53=A6)*(LEFT('Deník 06-2026'!$F$5:$F$53,3)=""602"")*'Deník 06-2026'!$G$5:$G$53)",1320000
+D6,,v provozu u 2 odběratelů
+E6,"=IFERROR(VLOOKUP(A6,Číselníky!$A$15:$B$32,2,0),""—"")",Kniha faraona
+A7,,HRA-2025-019
+B7,"=SUMPRODUCT(('Deník 06-2026'!$I$5:$I$53=A7)*(LEFT('Deník 06-2026'!$E$5:$E$53,3)=""518"")*'Deník 06-2026'!$G$5:$G$53)",0
+C7,"=SUMPRODUCT(('Deník 06-2026'!$I$5:$I$53=A7)*(LEFT('Deník 06-2026'!$F$5:$F$53,3)=""602"")*'Deník 06-2026'!$G$5:$G$53)",665000
+D7,,v provozu
+E7,"=IFERROR(VLOOKUP(A7,Číselníky!$A$15:$B$32,2,0),""—"")",Ovocný expres
+A8,,HRA-2026-012
+B8,"=SUMPRODUCT(('Deník 06-2026'!$I$5:$I$53=A8)*(LEFT('Deník 06-2026'!$E$5:$E$53,3)=""518"")*'Deník 06-2026'!$G$5:$G$53)",40000
+C8,"=SUMPRODUCT(('Deník 06-2026'!$I$5:$I$53=A8)*(LEFT('Deník 06-2026'!$F$5:$F$53,3)=""602"")*'Deník 06-2026'!$G$5:$G$53)",565000
+D8,,v provozu + nová certifikace
+E8,"=IFERROR(VLOOKUP(A8,Číselníky!$A$15:$B$32,2,0),""—"")",Vikingská plavba
+A9,,HRA-2026-014
+B9,"=SUMPRODUCT(('Deník 06-2026'!$I$5:$I$53=A9)*(LEFT('Deník 06-2026'!$E$5:$E$53,3)=""518"")*'Deník 06-2026'!$G$5:$G$53)",741000
+C9,"=SUMPRODUCT(('Deník 06-2026'!$I$5:$I$53=A9)*(LEFT('Deník 06-2026'!$F$5:$F$53,3)=""602"")*'Deník 06-2026'!$G$5:$G$53)",0
+D9,,ve vývoji — zatím jen náklady
+E9,"=IFERROR(VLOOKUP(A9,Číselníky!$A$15:$B$32,2,0),""—"")",Rubínové srdce
+A10,,HRA-2026-015
+B10,"=SUMPRODUCT(('Deník 06-2026'!$I$5:$I$53=A10)*(LEFT('Deník 06-2026'!$E$5:$E$53,3)=""518"")*'Deník 06-2026'!$G$5:$G$53)",351000
+C10,"=SUMPRODUCT(('Deník 06-2026'!$I$5:$I$53=A10)*(LEFT('Deník 06-2026'!$F$5:$F$53,3)=""602"")*'Deník 06-2026'!$G$5:$G$53)",0
+D10,,ve vývoji
+E10,"=IFERROR(VLOOKUP(A10,Číselníky!$A$15:$B$32,2,0),""—"")",Pouštní bouře
+A11,,HRA-2026-016
+B11,"=SUMPRODUCT(('Deník 06-2026'!$I$5:$I$53=A11)*(LEFT('Deník 06-2026'!$E$5:$E$53,3)=""518"")*'Deník 06-2026'!$G$5:$G$53)",182000
+C11,"=SUMPRODUCT(('Deník 06-2026'!$I$5:$I$53=A11)*(LEFT('Deník 06-2026'!$F$5:$F$53,3)=""602"")*'Deník 06-2026'!$G$5:$G$53)",0
+D11,,ve vývoji
+E11,"=IFERROR(VLOOKUP(A11,Číselníky!$A$15:$B$32,2,0),""—"")",—
+A12,,LOC-2026-031
+B12,"=SUMPRODUCT(('Deník 06-2026'!$I$5:$I$53=A12)*(LEFT('Deník 06-2026'!$E$5:$E$53,3)=""518"")*'Deník 06-2026'!$G$5:$G$53)",351000
+C12,"=SUMPRODUCT(('Deník 06-2026'!$I$5:$I$53=A12)*(LEFT('Deník 06-2026'!$F$5:$F$53,3)=""602"")*'Deník 06-2026'!$G$5:$G$53)",0
+D12,,lokalizace do němčiny
+E12,"=IFERROR(VLOOKUP(A12,Číselníky!$A$15:$B$32,2,0),""—"")",—
+A14,,"K přímým nákladům z deníku (IČO fakturace vývoje, grafiky a certifikace s kódem hry) se v manažerském P&L přičítá už jen režijní přirážka z listu Vstupy — mzdy vývoje jsou přímo v IČO fakturách."
+A16,,VÝNOSY PER KLIENT — ČERVEN 2026 (dle dimenze Klient v deníku)
+A17,,ID klienta
+B17,,Název
+C17,,Tržby (Kč)
+A18,,KL-001
+B18,"=VLOOKUP(A18,Číselníky!$A$6:$B$12,2,0)",Sazka a.s.
+C18,"=SUMPRODUCT(('Deník 06-2026'!$K$5:$K$53=A18)*(LEFT('Deník 06-2026'!$F$5:$F$53,3)=""602"")*'Deník 06-2026'!$G$5:$G$53)",985000
+A19,,KL-002
+B19,"=VLOOKUP(A19,Číselníky!$A$6:$B$12,2,0)",Beta Ops Ltd.
+C19,"=SUMPRODUCT(('Deník 06-2026'!$K$5:$K$53=A19)*(LEFT('Deník 06-2026'!$F$5:$F$53,3)=""602"")*'Deník 06-2026'!$G$5:$G$53)",1000000
+A20,,KL-003
+B20,"=VLOOKUP(A20,Číselníky!$A$6:$B$12,2,0)",Gama s.r.o.
+C20,"=SUMPRODUCT(('Deník 06-2026'!$K$5:$K$53=A20)*(LEFT('Deník 06-2026'!$F$5:$F$53,3)=""602"")*'Deník 06-2026'!$G$5:$G$53)",260000
+A21,,KL-004
+B21,"=VLOOKUP(A21,Číselníky!$A$6:$B$12,2,0)",Delta Bet GmbH
+C21,"=SUMPRODUCT(('Deník 06-2026'!$K$5:$K$53=A21)*(LEFT('Deník 06-2026'!$F$5:$F$53,3)=""602"")*'Deník 06-2026'!$G$5:$G$53)",285000
+A22,,KL-005
+B22,"=VLOOKUP(A22,Číselníky!$A$6:$B$12,2,0)",Epsilon Play s.r.o.
+C22,"=SUMPRODUCT(('Deník 06-2026'!$K$5:$K$53=A22)*(LEFT('Deník 06-2026'!$F$5:$F$53,3)=""602"")*'Deník 06-2026'!$G$5:$G$53)",280000
+A23,,KL-006
+B23,"=VLOOKUP(A23,Číselníky!$A$6:$B$12,2,0)",Zeta Lottery Ltd.
+C23,"=SUMPRODUCT(('Deník 06-2026'!$K$5:$K$53=A23)*(LEFT('Deník 06-2026'!$F$5:$F$53,3)=""602"")*'Deník 06-2026'!$G$5:$G$53)",165000
+A24,,KL-007
+B24,"=VLOOKUP(A24,Číselníky!$A$6:$B$12,2,0)",Éta Gaming Kft.
+C24,"=SUMPRODUCT(('Deník 06-2026'!$K$5:$K$53=A24)*(LEFT('Deník 06-2026'!$F$5:$F$53,3)=""602"")*'Deník 06-2026'!$G$5:$G$53)",130000
+A25,,Celkem
+C25,=SUM(C18:C24),3105000
+A27,,Koncentrace: podíl největšího klienta na tržbách měsíce
+C27,=MAX(C18:C24)/C25,0.322061191626409
+A28,,Pozn.: fakturace per klient sedí na klientský rozpad bloku A + B (Beta) + kohorty C na listu Rozpad tržeb.

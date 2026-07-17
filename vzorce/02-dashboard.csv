@@ -1,0 +1,70 @@
+bunka,vzorec,vypoctena_hodnota
+A1,,DASHBOARD — KLÍČOVÉ UKAZATELE (vše živě z ostatních listů)
+A2,,Aktualizuje se automaticky při každé změně sešitu. Poslední uzavřený měsíc: červen 2026 (ACT); plán: Budget 2026.
+A4,,1. MĚSÍC — ČERVEN 2026 (skutečnost z účetnictví)
+A5,,Tržby (Kč)
+B5,='Rozpad tržeb 2026'!H42,3105000
+D5,,Hrubý výsledek (Kč)
+E5,='Rozpad tržeb 2026'!H45,262460
+A6,,Náklady (Kč)
+B6,='Rozpad tržeb 2026'!H44,2842540
+D6,,Marže
+E6,='Rozpad tržeb 2026'!H46,0.0845281803542673
+A7,,Provozní cash flow — červen (Kč)
+B7,='Výkaz CF 06-2026'!C19,1227780
+D7,,Hotovost ke konci června (Kč)
+E7,='Výkaz CF 06-2026'!C27,7227780
+A9,,2. BOD ZVRATU A RECURRING BÁZE  —  „jedno číslo ke sledování“
+A10,,"Recurring tržby — blok A, červen (Kč/měs)"
+B10,='Rozpad tržeb 2026'!H29,2755000
+D10,,Fixní náklady (Kč/měs)
+E10,=Vstupy!B13,2862500
+A11,,Krytí fixních nákladů recurring bází
+B11,='Rozpad tržeb 2026'!H29/Vstupy!B13,0.962445414847162
+C11,"=IF('Rozpad tržeb 2026'!H29/Vstupy!B13>=1,""✓ nad bodem zvratu"",""⚠ pod bodem zvratu"")",⚠ pod bodem zvratu
+A12,,Vzdálenost od bodu zvratu — celkové tržby (Kč/měs)
+B12,='Rozpad tržeb 2026'!H42-'Rozpad tržeb 2026'!H44,262460
+A14,,3. PLÁN ROKU 2026 (Budget)
+A15,,Výnosy — rok (Kč)
+B15,=Budget!P26,41045317.9345368
+D15,,Očekávaný zisk — rok (Kč)
+E15,=Budget!P61,6695317.9345368
+A16,,Náklady — rok (Kč)
+B16,=Budget!P59,34350000
+D16,,Marže — rok
+E16,=Budget!P61/Budget!P26,0.163120138214428
+A17,,Měsíců se ziskem (z 12)
+B17,=SUMPRODUCT(--(Budget!C61:N61>0)),12
+C17,"=IF(SUMPRODUCT(--(Budget!C61:N61>0))=12,""✓"",""⚠"")",✓
+A19,,4. KLIENTI A KONCENTRACE
+A20,,Koncentrace největšího klienta (červen)
+B20,='Pohled per hra'!C27,0.322061191626409
+C20,"=IF('Pohled per hra'!C27>0.4,""⚠ nad 40 %"",""✓ pod 40 %"")",✓ pod 40 %
+D20,,Aktivní klienti (červen)
+E20,='Rozpad tržeb 2026'!H15,7
+A21,,Plánový podíl Sazky na royalty A
+B21,=Budget!B18,0.4
+D21,,Noví klienti v roce (kohorty)
+E21,,3
+A23,,5. PORTFOLIO HER (poslední 4 roky)
+A24,,ROI portfolia (výnosy / plné náklady)
+B24,='Kalkulace a portfolio'!B36,3.00110027567614
+D24,,Medián payback plného nákladu (kvartálů)
+E24,='Kalkulace a portfolio'!B37,4
+A25,,"Plný náklad průměrné hry, 375 h (Kč)"
+B25,='Kalkulace a portfolio'!G15,542403.846153846
+D25,,WIN / SOLID / SURVIVOR / BUST
+E25,"=TEXT('Kalkulace a portfolio'!F34,""0"")&"" / ""&TEXT('Kalkulace a portfolio'!F35,""0"")&"" / ""&TEXT('Kalkulace a portfolio'!F36,""0"")&"" / ""&TEXT('Kalkulace a portfolio'!F37,""0"")",2 / 4 / 2 / 2
+A27,,6. HOTOVOST A POLŠTÁŘ (projekce červenec–prosinec)
+A28,,Hotovost k 1. 7. 2026 (Kč)
+B28,='Cash-flow 6M'!B6,7227780
+D28,,Hotovost — konec roku (Kč)
+E28,='Cash-flow 6M'!H29,10507549.4325804
+A29,,Minimální polštář — 3× fixní náklady (Kč)
+B29,=3*Vstupy!B13,8587500
+D29,,Polštář dosažen v měsíci
+E29,"=IFERROR(INDEX('Cash-flow 6M'!$C$10:$H$10,MATCH(""OK"",'Cash-flow 6M'!$C$31:$H$31,0)),""v horizontu ne"")",Říjen
+A31,,7. ZDRAVÍ MODELU
+A32,,Živé kontroly konzistence
+B32,='Kontroly konzistence'!C23,✓ VŠE KONZISTENTNÍ
+A34,,Doporučené pořadí čtení pro měsíční review: 2 → 1 → 4 → 6 → 3 → 5. Detail a komentáře odchylek: list Plán vs. skutečnost.

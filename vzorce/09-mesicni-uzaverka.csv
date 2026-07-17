@@ -1,0 +1,66 @@
+bunka,vzorec,vypoctena_hodnota
+A1,,HARMONOGRAM MĚSÍČNÍ UZÁVĚRKY — DEN PO DNI
+A2,,D+n = n-tý pracovní den po konci měsíce. Cíl: kompletní reporting pack do D+10.
+A4,,Den
+B4,,Aktivita
+C4,,Odpovídá
+D4,,Výstup
+E4,,Vazba na list
+A5,,D+1
+B5,,"Uzávěrka timesheetů produkčního týmu; kontrola, že každá hodina má projektový kód (HRA / LOC / REZIE)"
+C5,,Ops + týmoví leadi
+D5,,Kompletní timesheety za měsíc
+E5,,—
+A6,,D+2
+B6,,Příjem měsíčních výkazů od odběratelů; párování výnosů per hra per odběratel; reklamace rozdílů
+C6,,Ekonom
+D6,,Podklad pro fakturaci rozčleněný per hra
+E6,,Pohled per hra
+A7,,D+3
+B7,,Vystavení faktur za revenue share (per hra na řádcích!); zaúčtování 311/602 vč. DPH režimů (tuzemsko / reverse charge)
+C7,,Účetní
+D7,,FV zaúčtované s dimenzí Zakázka
+E7,,Deník 06-2026
+A8,,D+4
+B8,,"Zaúčtování přijatých faktur; dohadné položky na nedošlé (cloud, licence); kontrola, že IČO faktury vývoje mají kód hry"
+C8,,Účetní
+D8,,Kompletní nákladová strana
+E8,,Deník 06-2026
+A9,,D+5
+B9,,"Zpracování a zaúčtování mezd HPP — management a backoffice (521.200, 524, srážky); příkazy k odvodům. IČO faktury vývoje s kódy her jsou zaúčtované v D+4. Zaúčtování měsíčních odpisů (551/082, interní doklad)."
+C9,,Mzdová účetní
+D9,,"Mzdy zaúčtované, odvody připravené"
+E9,,Deník 06-2026
+A10,,D+6
+B10,,"DPH: kontrola samovyměření u reverse charge, kontrolní hlášení; odsouhlasení saldokont 311/321; kontrola MD=DAL"
+C10,,Účetní
+D10,,"Předvaha bez rozdílů, DPH podklady"
+E10,,Předvaha 06-2026
+A11,,D+7
+B11,,Kontrola fakturovaných hodin IČO proti timesheetům; přímé náklady her jdou z účetnictví (518.5xx dle zakázky); kvartálně: přecenění hodinových sazeb dle skutečné utilizace
+C11,,Ekonom
+D11,,Plné přímé náklady per hra
+E11,,"Vstupy, Kalkulace a portfolio"
+A12,,D+8
+B12,,Aktualizace projektových P&L a portfolio dashboardu; klasifikace her WIN / SOLID / SURVIVOR / BUST; návrhy na vyřazení her
+C12,,Ekonom
+D12,,Portfolio dashboard
+E12,,Portfolio
+A13,,D+9
+B13,,"Aktualizace 6M cash-flow forecastu (skutečná inkasa, DSO per odběratel); rolling forecast výnosů; stress test největšího odběratele"
+C13,,Ekonom
+D13,,"Cash-flow projekce, scénáře"
+E13,,"Cash-flow 6M, Budget"
+A14,,D+10
+B14,,"Reporting pack pro management: P&L skutečnost vs. budget, portfolio, cash, utilizace, komentář odchylek"
+C14,,Ekonom + mgmt
+D14,,Měsíční reporting pack (~5 stran)
+E14,,všechny listy
+A17,,KONTROLNÍ VAZBA: ÚČETNICTVÍ ↔ FINANČNÍ MODEL
+A18,,Osobní náklady a fakturace IČO z deníku (521 + 524 + 518.51–53)
+B18,"=SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,3)=""521"")*'Deník 06-2026'!$G$5:$G$53)+SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,3)=""524"")*'Deník 06-2026'!$G$5:$G$53)+SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,6)=""518.51"")*'Deník 06-2026'!$G$5:$G$53)+SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,6)=""518.52"")*'Deník 06-2026'!$G$5:$G$53)+SUMPRODUCT((LEFT('Deník 06-2026'!$E$5:$E$53,6)=""518.53"")*'Deník 06-2026'!$G$5:$G$53)",2512340
+A19,,"Osobní náklady a fakturace IČO dle modelu (Vstupy, řádek Celkem)"
+B19,=Vstupy!$F$10,2517500
+A20,,Rozdíl (deník vs. model)
+B20,=B18-B19,-5160
+A21,,"Pozn.: Drobný rozdíl je v pořádku (zaokrouhlení paušálů IČO, skutečné mzdy vs. plán). Velký rozdíl = signál přecenit vstupy modelu nebo chyba v účtování. Tuto kontrolu dělat každý měsíc v D+7."

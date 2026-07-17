@@ -1,0 +1,100 @@
+bunka,vzorec,vypoctena_hodnota
+A1,,POUŽITÁ ÚČTOVÁ OSNOVA S ANALYTIKAMI
+A2,,"Analytické členění je navrženo tak, aby účetnictví přímo krmilo manažerský reporting (projektové P&L, portfolio dashboard)."
+A4,,Účet
+B4,,Název
+C4,,Poznámka k použití
+A5,,013.100
+B5,,Software — aktivované hry (nehmotný majetek)
+C5,,"vývojové náklady her fungujících 4+ let, odpis 48 měs."
+A6,,022.100
+B6,,Hardware (samostatné movité věci)
+C6,,HW nad limit; drobný HW jde do 501
+A7,,221.100
+B7,,Bankovní účet CZK
+A8,,311.100
+B8,,Odběratelé — tuzemsko
+C8,,analytika per odběratel v saldokontu
+A9,,311.200
+B9,,Odběratelé — EU / zahraničí
+C9,,"reverse charge, fakturace v EUR"
+A10,,321.100
+B10,,Dodavatelé
+C10,,analytika per dodavatel v saldokontu
+A11,,331.100
+B11,,Zaměstnanci — mzdy
+A12,,336.100
+B12,,Sociální pojištění
+A13,,336.200
+B13,,Zdravotní pojištění
+A14,,342.100
+B14,,Záloha na daň z příjmů ze mzdy
+A15,,343.100
+B15,,DPH na vstupu (tuzemsko)
+A16,,343.200
+B16,,DPH na vstupu — reverse charge
+C16,,"samovyměření, plný nárok na odpočet"
+A17,,343.500
+B17,,DPH na výstupu
+C17,,vč. samovyměření u RC
+A18,,501.100
+B18,,Spotřeba — drobný HW a materiál
+C18,,středisko REZIE
+A19,,518.100
+B19,,Nájemné a energie
+C19,,REZIE
+A20,,518.300
+B20,,Cloud a hosting
+C20,,REZIE (infrastruktura pro všechny hry)
+A21,,518.310
+B21,,SW licence a nástroje
+C21,,REZIE
+A22,,518.330
+B22,,"Účetní, právní a admin. služby"
+C22,,REZIE
+A23,,518.510
+B23,,Subdodávky — vývoj (IČO programátoři)
+C23,,VŽDY se zakázkou (kódem hry) → přímý náklad hry
+A24,,518.520
+B24,,Subdodávky — grafika (IČO grafici)
+C24,,VŽDY se zakázkou → přímý náklad hry
+A25,,518.530
+B25,,Subdodávky — ops/devops (IČO)
+C25,,REZIE — nelze přiřadit ke hře
+A26,,518.540
+B26,,Certifikace a testování her
+C26,,VŽDY se zakázkou → přímý náklad hry
+A27,,521.100
+B27,,Mzdy HPP — výroba (aktuálně nevyužito)
+C27,,vývojáři a grafici fakturují jako IČO → 518.510/520
+A28,,521.200
+B28,,"Mzdy HPP — režie (mgmt, backoffice)"
+C28,,středisko REZIE
+A29,,524.100
+B29,,Zákonné SP — zaměstnavatel
+C29,,dělit analytikou dle středisek shodně s 521
+A30,,524.200
+B30,,Zákonné ZP — zaměstnavatel
+A31,,568.100
+B31,,Bankovní poplatky
+A32,,602.101
+B32,,"Tržby — licence her, tuzemsko"
+C32,,VŽDY se zakázkou (kódem hry) a odběratelem
+A33,,602.201
+B33,,"Tržby — licence her, EU/zahraničí (RC)"
+C33,,VŽDY se zakázkou a odběratelem
+A34,,662.100
+B34,,Úroky z bankovního účtu
+A36,,073.100
+B36,,Oprávky k software (aktivované hry)
+C36,,kumulovaná amortizace aktivovaných her
+A37,,551.100
+B37,,Odpisy dlouhodobého nehmotného majetku
+C37,,amortizace aktivovaných her (4 roky) — ve výkazu CF add-back
+A38,,DIMENZE (povinné u každého zápisu):
+A39,,Středisko
+B39,,VYROBA / REZIE — dělí firmu na produkci a režii
+A40,,Zakázka
+B40,,HRA-RRRR-ČČČ = nová hra · LOC-RRRR-ČČČ = lokalizace · REZIE = nepřiřaditelné
+A41,,Pravidlo
+B41,,"Každý náklad na 518.510/520/540 a každá tržba na 602 MUSÍ mít kód hry. Vývoj fakturuje jako IČO, takže přímé náklady her jsou přímo v účetnictví; timesheety slouží ke kontrole fakturovaných hodin."

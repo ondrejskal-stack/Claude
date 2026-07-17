@@ -1,0 +1,35 @@
+radek,A,B,C
+1,PŘEHLED O PENĚŽNÍCH TOCÍCH — ČERVEN 2026,,
+2,Nepřímá metoda dle ČÚS 023 / vyhl. 500/2002 Sb. Sestaveno vzorci přímo z účetního deníku — při změně deníku se výkaz přepočítá.,,
+4,Ozn.,Položka,Kč
+5,P.,Stav peněžních prostředků a ekvivalentů na začátku období,6000000
+6,,PENĚŽNÍ TOKY Z PROVOZNÍ ČINNOSTI,
+7,Z.,Účetní výsledek hospodaření před zdaněním,263260
+8,A.1.,Úpravy o nepeněžní operace,54200
+9,A.1.1.,Odpisy stálých aktiv,55000
+10,A.1.5.,Vyúčtované výnosové úroky (−) / nákladové úroky (+),-800
+11,A.*,Čistý provozní CF před změnami pracovního kapitálu,317460
+12,A.2.,Změny stavu nepeněžních složek pracovního kapitálu,909520
+13,A.2.1.,Změna stavu pohledávek z provozní činnosti (vč. DPH),-1051820
+14,A.2.2.,Změna stavu krátkodobých závazků z provozní činnosti,1961340
+15,A.2.3.,Změna stavu zásob,0
+16,A.**,Čistý provozní CF před zdaněním,1226980
+17,A.4.,Přijaté úroky,800
+18,A.5.,Zaplacená daň z příjmů právnických osob (zálohy),0
+19,A.***,ČISTÝ PENĚŽNÍ TOK Z PROVOZNÍ ČINNOSTI,1227780
+20,,PENĚŽNÍ TOKY Z INVESTIČNÍ ČINNOSTI,
+21,B.1.,Výdaje spojené s nabytím stálých aktiv,0
+22,B.***,ČISTÝ PENĚŽNÍ TOK Z INVESTIČNÍ ČINNOSTI,0
+23,,PENĚŽNÍ TOKY Z FINANČNÍ ČINNOSTI,
+24,C.1.,"Změna stavu závazků z financování (úvěry, zápůjčky)",0
+25,C.***,ČISTÝ PENĚŽNÍ TOK Z FINANČNÍ ČINNOSTI,0
+26,F.,ČISTÉ ZVÝŠENÍ / SNÍŽENÍ PENĚŽNÍCH PROSTŘEDKŮ,1227780
+27,R.,Stav peněžních prostředků a ekvivalentů na konci období,7227780
+29,KONTROLA,,
+30,,Změna zůstatku 221 dle deníku (MD − DAL),1227780
+31,,Rozdíl proti řádku F. (musí být 0),0
+33,Poznámky k výkazu:,,
+34,"• Řádky s modrou nulou jsou položky, které v ukázkovém měsíci nenastaly (odpisy, zásoby, zálohy na daň PO, investice, financování) — ve skutečném provozu se doplní.",,
+35,"• Nákup HW v červnu šel do spotřeby (účet 501, drobný majetek), proto není v investiční činnosti; HW nad limit by šel na 022 a objevil se v B.1.",,
+36,• Záporný provozní CF jednoho měsíce není sám o sobě problém — fakturace odběratelům kolísá; sledovat trend a polštář na listu Cash-flow 6M.,,
+37,"• Srážková daň a odvody zaměstnanců jsou změnou závazků (A.2.2.), nikoli daní z příjmů firmy (A.5.).",,

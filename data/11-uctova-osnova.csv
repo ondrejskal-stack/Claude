@@ -1,0 +1,40 @@
+radek,A,B,C
+1,POUŽITÁ ÚČTOVÁ OSNOVA S ANALYTIKAMI,,
+2,"Analytické členění je navrženo tak, aby účetnictví přímo krmilo manažerský reporting (projektové P&L, portfolio dashboard).",,
+4,Účet,Název,Poznámka k použití
+5,013.100,Software — aktivované hry (nehmotný majetek),"vývojové náklady her fungujících 4+ let, odpis 48 měs."
+6,022.100,Hardware (samostatné movité věci),HW nad limit; drobný HW jde do 501
+7,221.100,Bankovní účet CZK,
+8,311.100,Odběratelé — tuzemsko,analytika per odběratel v saldokontu
+9,311.200,Odběratelé — EU / zahraničí,"reverse charge, fakturace v EUR"
+10,321.100,Dodavatelé,analytika per dodavatel v saldokontu
+11,331.100,Zaměstnanci — mzdy,
+12,336.100,Sociální pojištění,
+13,336.200,Zdravotní pojištění,
+14,342.100,Záloha na daň z příjmů ze mzdy,
+15,343.100,DPH na vstupu (tuzemsko),
+16,343.200,DPH na vstupu — reverse charge,"samovyměření, plný nárok na odpočet"
+17,343.500,DPH na výstupu,vč. samovyměření u RC
+18,501.100,Spotřeba — drobný HW a materiál,středisko REZIE
+19,518.100,Nájemné a energie,REZIE
+20,518.300,Cloud a hosting,REZIE (infrastruktura pro všechny hry)
+21,518.310,SW licence a nástroje,REZIE
+22,518.330,"Účetní, právní a admin. služby",REZIE
+23,518.510,Subdodávky — vývoj (IČO programátoři),VŽDY se zakázkou (kódem hry) → přímý náklad hry
+24,518.520,Subdodávky — grafika (IČO grafici),VŽDY se zakázkou → přímý náklad hry
+25,518.530,Subdodávky — ops/devops (IČO),REZIE — nelze přiřadit ke hře
+26,518.540,Certifikace a testování her,VŽDY se zakázkou → přímý náklad hry
+27,521.100,Mzdy HPP — výroba (aktuálně nevyužito),vývojáři a grafici fakturují jako IČO → 518.510/520
+28,521.200,"Mzdy HPP — režie (mgmt, backoffice)",středisko REZIE
+29,524.100,Zákonné SP — zaměstnavatel,dělit analytikou dle středisek shodně s 521
+30,524.200,Zákonné ZP — zaměstnavatel,
+31,568.100,Bankovní poplatky,
+32,602.101,"Tržby — licence her, tuzemsko",VŽDY se zakázkou (kódem hry) a odběratelem
+33,602.201,"Tržby — licence her, EU/zahraničí (RC)",VŽDY se zakázkou a odběratelem
+34,662.100,Úroky z bankovního účtu,
+36,073.100,Oprávky k software (aktivované hry),kumulovaná amortizace aktivovaných her
+37,551.100,Odpisy dlouhodobého nehmotného majetku,amortizace aktivovaných her (4 roky) — ve výkazu CF add-back
+38,DIMENZE (povinné u každého zápisu):,,
+39,Středisko,VYROBA / REZIE — dělí firmu na produkci a režii,
+40,Zakázka,HRA-RRRR-ČČČ = nová hra · LOC-RRRR-ČČČ = lokalizace · REZIE = nepřiřaditelné,
+41,Pravidlo,"Každý náklad na 518.510/520/540 a každá tržba na 602 MUSÍ mít kód hry. Vývoj fakturuje jako IČO, takže přímé náklady her jsou přímo v účetnictví; timesheety slouží ke kontrole fakturovaných hodin.",

@@ -1,0 +1,38 @@
+radek,A
+1,METODIKA — ÚČETNÍ A KALKULAČNÍ ZÁSADY MODELU
+2,"Souhrn zásad, na kterých sešit stojí. Detailní poznámky jsou žlutě zvýrazněné přímo u vzorců na jednotlivých listech (Vstupy A31 a A69, Deník A57)."
+4,1. LOGICKÝ TOK SEŠITU
+5,"Dashboard (klíčové ukazatele) → Vstupy (sazby, detailní rozpočet nákladů) → Kalkulace a portfolio (náklad, payback a klasifikace her) → Budget (jeden závazný roční plán, drivery) → Rozpad tržeb (ACT leden–červen z fakturace, plán červenec–prosinec tažený z Budgetu) → Cash-flow 6M (peněžní projekce z plánu) → Deník → Předvaha → Výkaz CF → Pohled per hra → Plán vs. skutečnost → Měsíční uzávěrka (proces) → Kontroly konzistence (17 živých kontrol). Každé číslo má jedno místo vzniku; ostatní listy ho tahají vzorcem — nikde se nepřepisuje ručně."
+7,2. NÁKLAD HRY — PŘÍMÝ A PLNÝ
+8,"Vývojáři, grafici i ops fakturují jako IČO (bez odvodů); jejich faktury nesou kód hry (dimenze Zakázka), takže PŘÍMÉ náklady her jsou přímo v účetnictví (518.510/520/540). Pozn. k riziku: plnoúvazková spolupráce IČO nese compliance riziko (švarcsystém) — smluvně ošetřit a průběžně revidovat."
+9,"Hodinové sazby = měsíční fakturace / produktivní hodiny (~130 h/měs = fond minus dovolená, nemoc, porady; měřit timesheety, kvartálně přeceňovat)."
+10,"PLNÝ náklad hry = přímý náklad + režijní přirážka na hodinu. Režijní pool = fixní náklady − přímé fakturace vývoje − odpisy her. Přímý náklad říká, kolik firma reálně utratí navíc; plný náklad říká, co musí hra vydělat, aby firma dlouhodobě žila."
+12,3. ODPISY A AKTIVACE HER (prevence dvojího započtení)
+13,"Aktivují se hry splňující PŘI VZNIKU kritéria aktivace (očekávaná dlouhodobá životnost dle žánru a komparátorů) — jako software (013), rovnoměrný odpis 48 měsíců (551/073); v odpisovém poolu jsou aktuálně hry žijící 3+ roky. Retroaktivní aktivace už zaúčtovaných nákladů se neprovádí."
+14,"Zásada č. 1: hra se aktivuje V OKAMŽIKU VZNIKU proti účtu aktivace (587) — vývojový náklad tak neprojde výsledovkou dvakrát (jednou při vývoji, podruhé v odpisech)."
+15,"Zásada č. 2: odpisy NEVSTUPUJÍ do režijní přirážky — jsou to náklady minulé produkce (portfolia), ne náklady výroby nových her; v přirážce by duplikovaly práci vývojářů, která do plné ceny nové hry vstupuje už přímo IČO fakturami. Ve firemním P&L (Budget, funkční členění) odpisy správně zůstávají."
+16,"Odvození výše odpisů: v odepisování jsou 4 hry žijící 3 a více let — z r. 2022 Stříbrný důl (~868 tis.) a Sedmičky retro (~579 tis.), z r. 2023 Kouzelný mlýn (~708 tis.) a Perly Vltavy (~492 tis.); aktivovaná hodnota ≈ 2,65 mil. Kč, zaokrouhleno na 2 640 000 Kč (žlutý driver Vstupy B32, živé ověření z Portfolia v D32). Měsíční odpis = 2 640 000 / 48 = 55 000 Kč. Bust (Měsíční brána) do poolu nepatří — u vyřazené hry se zůstatková cena jednorázově odepíše. Při dožití další hry do 3 let se navýší driver B32."
+17,"Odpisy jsou nepeněžní: ve Výkazu CF se přičítají zpět (A.1.1.), v CF projekci také; peněžním výdajem jsou skutečné investice (CAPEX)."
+19,"4. TRŽBY — TŘI BLOKY, VŠE RECURRING ROYALTY Z GGR"
+20,"A. Stávající klienti × stávající portfolio: živé hry × průměrný GGR na hru × sazba royalty (10 %); rozpad na 5 klientů podílem — Sazka 40 % (největší), Beta Ops 20 %, Delta Bet 16 %, Gama 12 %, Epsilon Play 12 %."
+21,"B. Stávající klienti × nové portfolio (30 nových her ročně, náběh u stávajících)."
+22,"C. Noví klienti po kohortách — nový odběratel chodí 1× za 0,5–1 rok a odebírá 1–2 hry měsíčně: výnos kohorty od akvizice POKRAČUJE a měsíčně roste po celý rok (start 90 tis., +15 tis./měs). Měsíce akvizice jsou flexibilní drivery v Budgetu (D11:F11) — aktuálně leden, duben a listopad. Do recurring báze A kohorta přechází až při ročním překlopení budgetu."
+23,"V ACT je výnos skutečnost z fakturace a metriky (GGR/hra) se dopočítávají zpětně; v PLÁNU drivery řídí výnos. Portfolio je řízeno distribucí (hity v chvostu), ne průměrem — proto hodně levných pokusů."
+25,5. PLÁNOVÁNÍ — JEDEN ZÁVAZNÝ PLÁN
+26,"Drivery se nastavují VÝHRADNĚ v Budgetu; plánové měsíce Rozpadu tržeb i tržby v CF projekci se z něj tahají vzorcem — žádný paralelní model, žádné varianty."
+27,"Náklady se budgetují bottom-up z detailního rozpočtu (Vstupy) — jsou fixní, budget nákladů = kapacitní plán; jediná páka je headcount a položky."
+28,"Pravidlo rolling forecastu: pokud se skutečnost odchyluje stejným směrem 3+ měsíce, neopravují se komentáře, ale drivery (GGR na hru, tempo nasazování her, podíly klientů)."
+30,6. CASH FLOW
+31,Inkasa = fakturace posunutá o DSO 1 měsíc (faktury placené do měsíce). Start projekce = hotovost k 1. 6. + skutečný červnový tok z Výkazu CF — projekce navazuje na účetnictví.
+32,"Výdaje = funkční členění nákladů; odpisy se přičítají zpět (nepeněžní), CAPEX je skutečný výdaj. Minimální polštář = 3× měsíční fixní náklady; stress test = snížit podíl největšího klienta nebo zvýšit DSO."
+33,"Zisk ≠ hotovost: rozdíl dělá pracovní kapitál (DSO, závazky) a odpisy — viditelné ve Výkazu CF (nepřímá metoda, kontrola proti pohybu na 221 = 0). Model je před daní z příjmů PO (21 %) — pro čistý pohled odečíst od zisku a v CF počítat se zálohami; DPH tok tuzemských klientů kryje kvartální odhad."
+35,7. KLASIFIKACE HER A ROZHODOVACÍ PRAVIDLA
+36,WIN = kumulativní výnos ≥ 3× plný náklad · SOLID = pokryl plný náklad · SURVIVOR = pokryl jen přímý · BUST = nepokryl ani přímý.
+37,"Payback se měří v kvartálech od releasu (přímý i plný náklad zvlášť). Pravidlo: hra dává smysl při paybacku plného nákladu do 12–18 měsíců; u mladých her (stáří ≤ 4 kvartály) je klasifikace ""zatím"", ne verdikt."
+38,Vyřazení hry: když kvartální výnos klesne pod náklad údržby a certifikací. Koncentrace klientů se hlídá jako samostatné riziko (Pohled per hra).
+40,8. REPORTING — ID A DIMENZE
+41,Master data v Číselnících: ID hry (HRA-RRRR-ČČČ / LOC-RRRR-ČČČ) a ID klienta (KL-ČČČ) se zakládají výhradně tam; názvy se všude dotahují vzorcem.
+42,Každý účetní zápis nese dimenze: účet × středisko (VYROBA/REZIE) × zakázka (ID hry) × klient (ID). Z toho automaticky vznikají pohledy per hra i per klient.
+43,Měsíční uzávěrka D+1 až D+10 (list Měsíční uzávěrka): timesheety → výkazy odběratelů → fakturace → náklady a odpisy → DPH → portfolio dashboard → cash forecast → reporting pack.
+45,9. KONTROLY
+46,"List Kontroly konzistence obsahuje 17 živých kontrol vazeb mezi listy (podvojnost, deník ↔ rozpad, Budget = Rozpad = CF, kalkulace ze sazeb…). Po každé změně sešitu musí celkový stav svítit ✓ VŠE KONZISTENTNÍ."

@@ -1,0 +1,19 @@
+radek,A,B,C,D,E
+1,HARMONOGRAM MĚSÍČNÍ UZÁVĚRKY — DEN PO DNI,,,,
+2,D+n = n-tý pracovní den po konci měsíce. Cíl: kompletní reporting pack do D+10.,,,,
+4,Den,Aktivita,Odpovídá,Výstup,Vazba na list
+5,D+1,"Uzávěrka timesheetů produkčního týmu; kontrola, že každá hodina má projektový kód (HRA / LOC / REZIE)",Ops + týmoví leadi,Kompletní timesheety za měsíc,—
+6,D+2,Příjem měsíčních výkazů od odběratelů; párování výnosů per hra per odběratel; reklamace rozdílů,Ekonom,Podklad pro fakturaci rozčleněný per hra,Pohled per hra
+7,D+3,Vystavení faktur za revenue share (per hra na řádcích!); zaúčtování 311/602 vč. DPH režimů (tuzemsko / reverse charge),Účetní,FV zaúčtované s dimenzí Zakázka,Deník 06-2026
+8,D+4,"Zaúčtování přijatých faktur; dohadné položky na nedošlé (cloud, licence); kontrola, že IČO faktury vývoje mají kód hry",Účetní,Kompletní nákladová strana,Deník 06-2026
+9,D+5,"Zpracování a zaúčtování mezd HPP — management a backoffice (521.200, 524, srážky); příkazy k odvodům. IČO faktury vývoje s kódy her jsou zaúčtované v D+4. Zaúčtování měsíčních odpisů (551/082, interní doklad).",Mzdová účetní,"Mzdy zaúčtované, odvody připravené",Deník 06-2026
+10,D+6,"DPH: kontrola samovyměření u reverse charge, kontrolní hlášení; odsouhlasení saldokont 311/321; kontrola MD=DAL",Účetní,"Předvaha bez rozdílů, DPH podklady",Předvaha 06-2026
+11,D+7,Kontrola fakturovaných hodin IČO proti timesheetům; přímé náklady her jdou z účetnictví (518.5xx dle zakázky); kvartálně: přecenění hodinových sazeb dle skutečné utilizace,Ekonom,Plné přímé náklady per hra,"Vstupy, Kalkulace a portfolio"
+12,D+8,Aktualizace projektových P&L a portfolio dashboardu; klasifikace her WIN / SOLID / SURVIVOR / BUST; návrhy na vyřazení her,Ekonom,Portfolio dashboard,Portfolio
+13,D+9,"Aktualizace 6M cash-flow forecastu (skutečná inkasa, DSO per odběratel); rolling forecast výnosů; stress test největšího odběratele",Ekonom,"Cash-flow projekce, scénáře","Cash-flow 6M, Budget"
+14,D+10,"Reporting pack pro management: P&L skutečnost vs. budget, portfolio, cash, utilizace, komentář odchylek",Ekonom + mgmt,Měsíční reporting pack (~5 stran),všechny listy
+17,KONTROLNÍ VAZBA: ÚČETNICTVÍ ↔ FINANČNÍ MODEL,,,,
+18,Osobní náklady a fakturace IČO z deníku (521 + 524 + 518.51–53),2512340,,,
+19,"Osobní náklady a fakturace IČO dle modelu (Vstupy, řádek Celkem)",2517500,,,
+20,Rozdíl (deník vs. model),-5160,,,
+21,"Pozn.: Drobný rozdíl je v pořádku (zaokrouhlení paušálů IČO, skutečné mzdy vs. plán). Velký rozdíl = signál přecenit vstupy modelu nebo chyba v účtování. Tuto kontrolu dělat každý měsíc v D+7.",,,,

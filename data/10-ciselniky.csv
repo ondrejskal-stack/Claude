@@ -1,0 +1,33 @@
+radek,A,B,C,D,E
+1,ČÍSELNÍKY — MASTER DATA PRO REPORTING,,,,
+2,"Jednotné ID klienta a hry používají všechny listy (deník, portfolio, budget, pohled per hra). Nový klient / hra se zakládá VÝHRADNĚ zde.",,,,
+4,KLIENTI,,,,
+5,ID klienta,Název,Země,Režim DPH,Stav
+6,KL-001,Sazka a.s.,CZ,tuzemsko 21 %,aktivní — největší klient
+7,KL-002,Beta Ops Ltd.,Malta,reverse charge EU,aktivní
+8,KL-003,Gama s.r.o.,SK,reverse charge EU,aktivní
+9,KL-004,Delta Bet GmbH,AT,reverse charge EU,aktivní
+10,KL-005,Epsilon Play s.r.o.,CZ,tuzemsko 21 %,aktivní
+11,KL-006,Zeta Lottery Ltd.,Malta,reverse charge EU,"aktivní — nový klient (leden 2026, kohorta 1)"
+12,KL-007,Éta Gaming Kft.,HU,reverse charge EU,"aktivní — nový klient (duben 2026, kohorta 2)"
+15,HRY,,,,
+16,ID hry,Název,Release,Stav,Pozn.
+17,HRA-2022-003,Stříbrný důl,2022 Q3,živá,"veterán, dlouhý chvost"
+18,HRA-2022-007,Sedmičky retro,2022 Q4,živá,
+19,HRA-2023-002,Měsíční brána,2023 Q1,vyřazení — kandidát,bust
+20,HRA-2023-011,Kouzelný mlýn,2023 Q2,živá,hit portfolia
+21,HRA-2023-024,Perly Vltavy,2023 Q4,živá,pomalý náběh
+22,HRA-2024-004,Ledová jeskyně,2024 Q1,vyřazení — kandidát,bust
+23,HRA-2024-019,Dračí poklad,2024 Q3,živá,sledovat — survivor
+24,HRA-2025-006,Zlaté klasy,2025 Q1,živá,
+25,HRA-2025-013,Ohnivé ovoce,2025 Q2,živá,rostoucí hvězda
+26,HRA-2025-027,Noční Praha,2025 Q4,živá,v náběhu
+27,HRA-2024-003,Zlatá sedma,2024 Q2,živá — top titul,u KL-003
+28,HRA-2025-008,Kniha faraona,2025 Q1,živá — top titul,u KL-001 a KL-002
+29,HRA-2025-019,Ovocný expres,2025 Q3,živá,u KL-002
+30,HRA-2026-012,Vikingská plavba,2026 Q1,živá,"nově certifikovaná, u KL-001"
+31,HRA-2026-014,Rubínové srdce,—,ve vývoji,
+32,HRA-2026-015,Pouštní bouře,—,ve vývoji,
+33,HRA-2026-016,Safari štěstí,—,ve vývoji,
+34,LOC-2026-031,Kniha faraona — DE,—,lokalizace ve vývoji,
+36,"Konvence ID: HRA-RRRR-ČČČ, LOC-RRRR-ČČČ, KL-ČČČ. Portfolio zobrazuje ukázkový výběr 10 her z ~65 živých; top tituly z deníku jsou v číselníku také. V červnovém deníku fakturovalo všech 7 aktivních klientů (KL-001 až KL-007).",,,,
