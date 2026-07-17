@@ -18,8 +18,21 @@ class CheckResult:
 
 
 def run_checks(
-    journal: Journal, chart: ChartOfAccounts, trial_balance: TrialBalance, cf: CashFlowStatement
+    journal: Journal,
+    chart: ChartOfAccounts,
+    trial_balance: TrialBalance,
+    cf: CashFlowStatement,
+    *,
+    zakazka_required_prefixes: tuple[str, ...] | None = DIRECT_COST_PREFIXES
+    + REVENUE_ACCOUNT_PREFIXES,
+    require_klient_on_revenue: bool = True,
 ) -> list[CheckResult]:
+    """
+    `zakazka_required_prefixes` a `require_klient_on_revenue` odrážejí pravidla
+    referenčního projektu (Metodika, Účtová osnova) — u jiné účtové osnovy/jiného
+    oboru je vypni (None / False), pokud daná firma stejné pravidlo nemá
+    (např. retailová hotovostní tržba bez ID klienta je normální).
+    """
     results: list[CheckResult] = []
 
     diff = trial_balance.md_dal_diff
@@ -34,30 +47,31 @@ def run_checks(
     cf_diff = cf.kontrola_rozdil
     results.append(
         CheckResult(
-            nazev="Výkaz CF (nepřímá metoda) = skutečný pohyb na bank. účtu",
+            nazev="Výkaz CF (nepřímá metoda) = skutečný pohyb na peněžních účtech",
             ok=cf_diff == 0,
             detail=f"rozdíl = {cf_diff}",
         )
     )
 
-    missing_zakazka = [
-        e
-        for e in journal.entries
-        if (e.md.startswith(DIRECT_COST_PREFIXES) or e.dal.startswith(REVENUE_ACCOUNT_PREFIXES))
-        and (not e.zakazka or e.zakazka == NON_GAME_ZAKAZKA)
-    ]
-    results.append(
-        CheckResult(
-            nazev="Každý přímý náklad hry (518.510/520/540) a každá tržba (602) má kód hry",
-            ok=not missing_zakazka,
-            detail=(
-                "OK"
-                if not missing_zakazka
-                else f"{len(missing_zakazka)} zápis(ů) bez kódu hry: "
-                + ", ".join(e.cislo for e in missing_zakazka[:10])
-            ),
+    if zakazka_required_prefixes:
+        missing_zakazka = [
+            e
+            for e in journal.entries
+            if (e.md.startswith(zakazka_required_prefixes) or e.dal.startswith(zakazka_required_prefixes))
+            and (not e.zakazka or e.zakazka == NON_GAME_ZAKAZKA)
+        ]
+        results.append(
+            CheckResult(
+                nazev=f"Účty {', '.join(zakazka_required_prefixes)} mají vždy vyplněný kód zakázky",
+                ok=not missing_zakazka,
+                detail=(
+                    "OK"
+                    if not missing_zakazka
+                    else f"{len(missing_zakazka)} zápis(ů) bez kódu zakázky: "
+                    + ", ".join(e.cislo for e in missing_zakazka[:10])
+                ),
+            )
         )
-    )
 
     missing_stredisko = [e for e in journal.entries if not e.stredisko]
     results.append(
@@ -84,23 +98,24 @@ def run_checks(
         )
     )
 
-    revenue_missing_klient = [
-        e
-        for e in journal.entries
-        if e.dal.startswith(REVENUE_ACCOUNT_PREFIXES) and not e.klient
-    ]
-    results.append(
-        CheckResult(
-            nazev="Každá tržba (602) má vyplněného klienta",
-            ok=not revenue_missing_klient,
-            detail=(
-                "OK"
-                if not revenue_missing_klient
-                else f"{len(revenue_missing_klient)} zápis(ů) bez klienta: "
-                + ", ".join(e.cislo for e in revenue_missing_klient[:10])
-            ),
+    if require_klient_on_revenue:
+        revenue_missing_klient = [
+            e
+            for e in journal.entries
+            if e.dal.startswith(REVENUE_ACCOUNT_PREFIXES) and not e.klient
+        ]
+        results.append(
+            CheckResult(
+                nazev="Každá tržba (602) má vyplněného klienta",
+                ok=not revenue_missing_klient,
+                detail=(
+                    "OK"
+                    if not revenue_missing_klient
+                    else f"{len(revenue_missing_klient)} zápis(ů) bez klienta: "
+                    + ", ".join(e.cislo for e in revenue_missing_klient[:10])
+                ),
+            )
         )
-    )
 
     return results
 

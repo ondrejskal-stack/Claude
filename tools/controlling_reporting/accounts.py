@@ -20,9 +20,19 @@ NON_CASH_RECLASS_PREFIXES = ("587",)  # aktivace hry proti 013 — nepeněžní
 INCOME_TAX_PREFIXES = ("341", "381.100")
 REVENUE_PREFIX = "6"
 COST_PREFIX = "5"
+# Výchozí (referenční projekt herního studia): přímý náklad hry vždy nese
+# konkrétní IČO-subdodavatelské účty, tržba vždy 602. U jiné účtové osnovy
+# (viz Remy design s.r.o. — nábytkářská výroba) tohle neplatí; per-zakázka
+# pohled proto v `game_view.py` nepoužívá tyto konkrétní účty, ale obecné
+# třídy REVENUE_PREFIX/COST_PREFIX v kombinaci s vyplněnou dimenzí Zakázka.
 DIRECT_COST_PREFIXES = ("518.510", "518.520", "518.540")
 REVENUE_ACCOUNT_PREFIXES = ("602",)
-BANK_PREFIXES = ("221",)
+# Peněžní prostředky a ekvivalenty pro účely Výkazu CF. Referenční projekt má
+# jen bankovní účet (221); firmy s pokladnou (211) ji sem musí přidat, jinak
+# kontrola CF vs. skutečný pohyb peněz neprojde (viz report.build_report
+# parametr cash_prefixes).
+CASH_PREFIXES = ("221",)
+BANK_PREFIXES = CASH_PREFIXES  # zpětně kompatibilní alias
 
 
 @dataclass(frozen=True)

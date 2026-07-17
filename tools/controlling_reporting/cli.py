@@ -6,6 +6,7 @@ import sys
 from decimal import Decimal
 from pathlib import Path
 
+from .accounts import CASH_PREFIXES, DIRECT_COST_PREFIXES, REVENUE_ACCOUNT_PREFIXES
 from .report import build_report, write_workbook
 
 
@@ -18,14 +19,29 @@ def main(argv: list[str] | None = None) -> int:
 
     run_p = sub.add_parser("run", help="Vygeneruj reportingový balíček z deníku.")
     run_p.add_argument("journal", type=Path, help="Cesta k CSV deníku (cislo,datum,doklad,popis,md,dal,castka,stredisko,zakazka,poznamka,klient).")
-    run_p.add_argument("--opening-cash", type=str, default="0", help="Počáteční stav bankovního účtu (Kč) na začátku období.")
+    run_p.add_argument("--opening-cash", type=str, default="0", help="Počáteční stav peněžních účtů (Kč) na začátku období.")
     run_p.add_argument("--chart", type=Path, default=None, help="Vlastní účtová osnova (CSV: ucet,nazev,poznamka). Výchozí = referenční osnova projektu.")
     run_p.add_argument("--output", type=Path, default=Path("reporting_balicek.xlsx"), help="Cesta k výstupnímu .xlsx souboru.")
+    run_p.add_argument("--cash-accounts", type=str, default=",".join(CASH_PREFIXES),
+                        help="Čárkou oddělené prefixy peněžních účtů (banka, pokladna…). Výchozí: " + ",".join(CASH_PREFIXES))
+    run_p.add_argument("--zakazka-required-accounts", type=str, default=",".join(DIRECT_COST_PREFIXES + REVENUE_ACCOUNT_PREFIXES),
+                        help="Čárkou oddělené prefixy účtů, které musí vždy nést kód zakázky. Prázdný řetězec = kontrolu vypnout (jiná účtová osnova).")
+    run_p.add_argument("--no-klient-check", action="store_true",
+                        help="Vypni kontrolu 'každá tržba má klienta' (např. retailové hotovostní tržby bez ID zákazníka).")
 
     args = parser.parse_args(argv)
 
     if args.command == "run":
-        bundle = build_report(args.journal, Decimal(args.opening_cash), args.chart)
+        cash_prefixes = tuple(p for p in args.cash_accounts.split(",") if p)
+        zakazka_prefixes = tuple(p for p in args.zakazka_required_accounts.split(",") if p) or None
+        bundle = build_report(
+            args.journal,
+            Decimal(args.opening_cash),
+            args.chart,
+            cash_prefixes=cash_prefixes,
+            zakazka_required_prefixes=zakazka_prefixes,
+            require_klient_on_revenue=not args.no_klient_check,
+        )
         write_workbook(bundle, args.output)
 
         tb = bundle.trial_balance

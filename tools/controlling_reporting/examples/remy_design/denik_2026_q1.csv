@@ -1,0 +1,106 @@
+cislo,datum,doklad,popis,md,dal,castka,stredisko,zakazka,poznamka,klient
+1,2026-01-02,FAP-2026-001,Faktura přijatá - nákup masivního dřeva,501000,321000,100231,100 - Výroba,ZAK-2026-02,Standardní zaúčtování,Truhlářství Novák
+2,2026-01-02,VPD-2026-001,VPD - tankování nafty do dodávky,512000,211000,3576,400 - Logistika,,Standardní zaúčtování,
+3,2026-01-05,BV-2026-001,Úhrada přijaté faktury FAP-2026-001,321000,221000,100231,100 - Výroba,ZAK-2026-02,Platba z účtu - VS001,Truhlářství Novák
+4,2026-01-05,PPD-2026-001,PPD - hotovostní tržba za doplňky,211000,601000,3357,200 - Prodejna,,,
+5,2026-01-05,FAP-2026-002,Faktura přijatá - pronájem prostor a dílny,518000,321000,25000,300 - Režie,,,Lignum a.s.
+6,2026-01-06,FAP-2026-003,Faktura přijatá - nákup masivního dřeva,501000,321000,64719,100 - Výroba,ZAK-2026-03,Standardní zaúčtování,Nábytek Komfort
+7,2026-01-06,FAP-2026-004,Faktura přijatá - pronájem prostor a dílny,518000,321000,25000,300 - Režie,,Standardní zaúčtování,Truhlářství Novák
+8,2026-01-06,VPD-2026-002,VPD - tankování nafty do dodávky,512000,211000,2157,400 - Logistika,,Standardní zaúčtování,
+9,2026-01-09,BV-2026-002,Úhrada přijaté faktury FAP-2026-002,321000,221000,25000,300 - Režie,,Platba z účtu - VS002,Lignum a.s.
+10,2026-01-09,BV-2026-003,Úhrada přijaté faktury FAP-2026-003,321000,221000,64719,100 - Výroba,ZAK-2026-03,Platba z účtu - VS003,Nábytek Komfort
+11,2026-01-09,FAP-2026-005,Faktura přijatá - nákup masivního dřeva,501000,321000,65249,100 - Výroba,ZAK-2026-01,Standardní zaúčtování,Lignum a.s.
+12,2026-01-10,VPD-2026-003,VPD - tankování nafty do dodávky,512000,211000,2018,400 - Logistika,,Standardní zaúčtování,
+13,2026-01-10,FA-2026-001,Faktura vydaná - zakázková výroba nábytku,311000,601000,99773,100 - Výroba,ZAK-2026-05,Standardní zaúčtování,Soukromá osoba - Novotný
+14,2026-01-10,BV-2026-004,Úhrada přijaté faktury FAP-2026-004,321000,221000,25000,300 - Režie,,Platba z účtu - VS004,Truhlářství Novák
+15,2026-01-13,BV-2026-005,Úhrada vydané faktury FA-2026-001,221000,311000,99773,100 - Výroba,ZAK-2026-05,Párovací symbol: 26-001,Soukromá osoba - Novotný
+16,2026-01-13,ID-2026-001,Zúčtování mezd - hrubá mzda,521000,331000,145000,300 - Režie,,Interní doklad mzdy,
+17,2026-01-13,ID-2026-002,Zúčtování mezd - hrubá mzda,521000,331000,145000,300 - Režie,,Interní doklad mzdy,
+18,2026-01-15,ID-2026-003,Zúčtování mezd - hrubá mzda,521000,331000,145000,300 - Režie,,Interní doklad mzdy,
+19,2026-01-15,BV-2026-006,Úhrada přijaté faktury FAP-2026-005,321000,221000,65249,100 - Výroba,ZAK-2026-01,Platba z účtu - VS005,Lignum a.s.
+20,2026-01-15,ID-2026-004,Zúčtování mezd - hrubá mzda,521000,331000,145000,300 - Režie,,Interní doklad mzdy,
+21,2026-01-16,FAP-2026-006,Faktura přijatá - inzerce a reklama,518000,321000,14674,300 - Režie,,,Truhlářství Novák
+22,2026-01-16,VPD-2026-004,VPD - tankování nafty do dodávky,512000,211000,3603,400 - Logistika,,Standardní zaúčtování,
+23,2026-01-16,FAP-2026-007,Faktura přijatá - inzerce a reklama,518000,321000,6411,300 - Režie,,Standardní zaúčtování,Dřevo Trade s.r.o.
+24,2026-01-18,BV-2026-007,Úhrada přijaté faktury FAP-2026-006,321000,221000,14674,300 - Režie,,Platba z účtu - VS006,Truhlářství Novák
+25,2026-01-18,FA-2026-002,Faktura vydaná - prodej materiálu a odřezků,311000,604000,6662,200 - Prodejna,,Standardní zaúčtování,Soukromá osoba - Novotný
+26,2026-01-18,FAP-2026-008,Faktura přijatá - pronájem prostor a dílny,518000,321000,25000,300 - Režie,,,Nábytek Komfort
+27,2026-01-21,BV-2026-008,Úhrada vydané faktury FA-2026-002,221000,311000,6662,200 - Prodejna,,Párovací symbol: 26-002,Soukromá osoba - Novotný
+28,2026-01-21,BV-2026-009,Úhrada přijaté faktury FAP-2026-007,321000,221000,6411,300 - Režie,,Platba z účtu - VS007,Dřevo Trade s.r.o.
+29,2026-01-21,FAP-2026-009,Faktura přijatá - pronájem prostor a dílny,518000,321000,25000,300 - Režie,,Standardní zaúčtování,Truhlářství Novák
+30,2026-01-22,FAP-2026-010,Faktura přijatá - nákup masivního dřeva,501000,321000,121065,100 - Výroba,ZAK-2026-05,,Truhlářství Novák
+31,2026-01-22,FA-2026-003,Faktura vydaná - zakázková výroba nábytku,311000,601000,159223,100 - Výroba,ZAK-2026-02,Standardní zaúčtování,Dřevo Trade s.r.o.
+32,2026-01-22,BV-2026-010,Úhrada vydané faktury FA-2026-003,221000,311000,159223,100 - Výroba,ZAK-2026-02,Párovací symbol: 26-003,Dřevo Trade s.r.o.
+33,2026-01-23,BV-2026-011,Úhrada přijaté faktury FAP-2026-008,321000,221000,25000,300 - Režie,,Platba z účtu - VS008,Nábytek Komfort
+34,2026-01-23,FA-2026-004,Faktura vydaná - prodej materiálu a odřezků,311000,604000,13244,200 - Prodejna,,Standardní zaúčtování,Dřevo Trade s.r.o.
+35,2026-01-23,BV-2026-012,Úhrada přijaté faktury FAP-2026-009,321000,221000,25000,300 - Režie,,Platba z účtu - VS009,Truhlářství Novák
+36,2026-01-25,BV-2026-013,Úhrada přijaté faktury FAP-2026-010,321000,221000,121065,100 - Výroba,ZAK-2026-05,Platba z účtu - VS010,Truhlářství Novák
+37,2026-01-25,FAP-2026-011,Faktura přijatá - pronájem prostor a dílny,518000,321000,25000,300 - Režie,,,Truhlářství Novák
+38,2026-01-25,BV-2026-014,Úhrada vydané faktury FA-2026-004,221000,311000,13244,200 - Prodejna,,Párovací symbol: 26-004,Dřevo Trade s.r.o.
+39,2026-01-27,BV-2026-015,Úhrada přijaté faktury FAP-2026-011,321000,221000,25000,300 - Režie,,Platba z účtu - VS011,Truhlářství Novák
+40,2026-01-27,FAP-2026-012,Faktura přijatá - inzerce a reklama,518000,321000,10566,300 - Režie,,Standardní zaúčtování,Nábytek Komfort
+41,2026-01-27,BV-2026-016,Úhrada přijaté faktury FAP-2026-012,321000,221000,10566,300 - Režie,,Platba z účtu - VS012,Nábytek Komfort
+42,2026-01-28,FA-2026-005,Faktura vydaná - zakázková výroba nábytku,311000,601000,137378,100 - Výroba,ZAK-2026-01,,Nábytek Komfort
+43,2026-01-28,BV-2026-017,Úhrada vydané faktury FA-2026-005,221000,311000,137378,100 - Výroba,ZAK-2026-01,Párovací symbol: 26-005,Nábytek Komfort
+44,2026-01-28,FA-2026-006,Faktura vydaná - zakázková výroba nábytku,311000,601000,112206,100 - Výroba,ZAK-2026-04,,Lignum a.s.
+45,2026-01-29,BV-2026-018,Úhrada vydané faktury FA-2026-006,221000,311000,112206,100 - Výroba,ZAK-2026-04,Párovací symbol: 26-006,Lignum a.s.
+46,2026-01-29,FA-2026-007,Faktura vydaná - zakázková výroba nábytku,311000,601000,57763,100 - Výroba,ZAK-2026-03,,Soukromá osoba - Novotný
+47,2026-01-29,FA-2026-008,Faktura vydaná - zakázková výroba nábytku,311000,601000,83305,100 - Výroba,ZAK-2026-01,Standardní zaúčtování,Dřevo Trade s.r.o.
+48,2026-01-31,FAP-2026-013,Faktura přijatá - nákup masivního dřeva,501000,321000,60832,100 - Výroba,ZAK-2026-01,Standardní zaúčtování,Dřevo Trade s.r.o.
+49,2026-01-31,BV-2026-019,Úhrada přijaté faktury FAP-2026-013,321000,221000,60832,100 - Výroba,ZAK-2026-01,Platba z účtu - VS013,Dřevo Trade s.r.o.
+50,2026-01-31,PPD-2026-002,PPD - hotovostní tržba za doplňky,211000,601000,2800,200 - Prodejna,,,
+51,2026-02-01,FAP-2026-014,Faktura přijatá - inzerce a reklama,518000,321000,5198,300 - Režie,,Standardní zaúčtování,Truhlářství Novák
+52,2026-02-01,BV-2026-020,Úhrada vydané faktury FA-2026-007,221000,311000,57763,100 - Výroba,ZAK-2026-03,Párovací symbol: 26-007,Soukromá osoba - Novotný
+53,2026-02-01,FA-2026-009,Faktura vydaná - prodej materiálu a odřezků,311000,604000,14856,200 - Prodejna,,Standardní zaúčtování,Lignum a.s.
+54,2026-02-04,BV-2026-021,Úhrada přijaté faktury FAP-2026-014,321000,221000,5198,300 - Režie,,Platba z účtu - VS014,Truhlářství Novák
+55,2026-02-04,VPD-2026-005,VPD - tankování nafty do dodávky,512000,211000,2939,400 - Logistika,,Standardní zaúčtování,
+56,2026-02-04,BV-2026-022,Úhrada vydané faktury FA-2026-008,221000,311000,83305,100 - Výroba,ZAK-2026-01,Párovací symbol: 26-008,Dřevo Trade s.r.o.
+57,2026-02-05,VPD-2026-006,VPD - tankování nafty do dodávky,512000,211000,1581,400 - Logistika,,Standardní zaúčtování,
+58,2026-02-05,FA-2026-010,Faktura vydaná - prodej materiálu a odřezků,311000,604000,14624,200 - Prodejna,,Standardní zaúčtování,Dřevo Trade s.r.o.
+59,2026-02-05,FAP-2026-015,Faktura přijatá - nákup masivního dřeva,501000,321000,58411,100 - Výroba,ZAK-2026-05,,Soukromá osoba - Novotný
+60,2026-02-07,FA-2026-011,Faktura vydaná - prodej materiálu a odřezků,311000,604000,20872,200 - Prodejna,,,Nábytek Komfort
+61,2026-02-07,FAP-2026-016,Faktura přijatá - inzerce a reklama,518000,321000,7716,300 - Režie,,,Nábytek Komfort
+62,2026-02-07,BV-2026-023,Úhrada přijaté faktury FAP-2026-015,321000,221000,58411,100 - Výroba,ZAK-2026-05,Platba z účtu - VS015,Soukromá osoba - Novotný
+63,2026-02-08,BV-2026-024,Úhrada přijaté faktury FAP-2026-016,321000,221000,7716,300 - Režie,,Platba z účtu - VS016,Nábytek Komfort
+64,2026-02-08,FA-2026-012,Faktura vydaná - zakázková výroba nábytku,311000,601000,160325,100 - Výroba,ZAK-2026-05,,Nábytek Komfort
+65,2026-02-08,FAP-2026-017,Faktura přijatá - inzerce a reklama,518000,321000,4480,300 - Režie,,Standardní zaúčtování,Soukromá osoba - Novotný
+66,2026-02-09,BV-2026-025,Úhrada přijaté faktury FAP-2026-017,321000,221000,4480,300 - Režie,,Platba z účtu - VS017,Soukromá osoba - Novotný
+67,2026-02-09,FAP-2026-018,Faktura přijatá - pronájem prostor a dílny,518000,321000,25000,300 - Režie,,,Dřevo Trade s.r.o.
+68,2026-02-09,BV-2026-026,Úhrada přijaté faktury FAP-2026-018,321000,221000,25000,300 - Režie,,Platba z účtu - VS018,Dřevo Trade s.r.o.
+69,2026-02-12,BV-2026-027,Úhrada vydané faktury FA-2026-009,221000,311000,14856,200 - Prodejna,,Párovací symbol: 26-009,Lignum a.s.
+70,2026-02-12,BV-2026-028,Úhrada vydané faktury FA-2026-010,221000,311000,14624,200 - Prodejna,,Párovací symbol: 26-010,Dřevo Trade s.r.o.
+71,2026-02-12,PPD-2026-003,PPD - hotovostní tržba za doplňky,211000,601000,2772,200 - Prodejna,,,
+72,2026-02-13,BV-2026-029,Úhrada vydané faktury FA-2026-011,221000,311000,20872,200 - Prodejna,,Párovací symbol: 26-011,Nábytek Komfort
+73,2026-02-13,ID-2026-005,Zúčtování mezd - hrubá mzda,521000,331000,145000,300 - Režie,,Interní doklad mzdy,
+74,2026-02-13,ID-2026-006,Zúčtování mezd - hrubá mzda,521000,331000,145000,300 - Režie,,Interní doklad mzdy,
+75,2026-02-14,ID-2026-007,Zúčtování mezd - hrubá mzda,521000,331000,145000,300 - Režie,,Interní doklad mzdy,
+76,2026-02-14,BV-2026-030,Úhrada vydané faktury FA-2026-012,221000,311000,160325,100 - Výroba,ZAK-2026-05,Párovací symbol: 26-012,Nábytek Komfort
+77,2026-02-14,ID-2026-008,Zúčtování mezd - hrubá mzda,521000,331000,145000,300 - Režie,,Interní doklad mzdy,
+78,2026-02-16,FAP-2026-019,Faktura přijatá - pronájem prostor a dílny,518000,321000,25000,300 - Režie,,,Nábytek Komfort
+79,2026-02-16,BV-2026-031,Úhrada přijaté faktury FAP-2026-019,321000,221000,25000,300 - Režie,,Platba z účtu - VS019,Nábytek Komfort
+80,2026-02-16,FA-2026-013,Faktura vydaná - zakázková výroba nábytku,311000,601000,88629,100 - Výroba,ZAK-2026-02,,Soukromá osoba - Novotný
+81,2026-02-19,FA-2026-014,Faktura vydaná - zakázková výroba nábytku,311000,601000,177176,100 - Výroba,ZAK-2026-03,,Truhlářství Novák
+82,2026-02-19,VPD-2026-007,VPD - tankování nafty do dodávky,512000,211000,3062,400 - Logistika,,,
+83,2026-02-19,FAP-2026-020,Faktura přijatá - pronájem prostor a dílny,518000,321000,25000,300 - Režie,,,Nábytek Komfort
+84,2026-02-21,VPD-2026-008,VPD - tankování nafty do dodávky,512000,211000,2564,400 - Logistika,,,
+85,2026-02-21,BV-2026-032,Úhrada přijaté faktury FAP-2026-020,321000,221000,25000,300 - Režie,,Platba z účtu - VS020,Nábytek Komfort
+86,2026-02-21,FA-2026-015,Faktura vydaná - zakázková výroba nábytku,311000,601000,144044,100 - Výroba,ZAK-2026-03,,Dřevo Trade s.r.o.
+87,2026-02-24,FAP-2026-021,Faktura přijatá - pronájem prostor a dílny,518000,321000,25000,300 - Režie,,Standardní zaúčtování,Truhlářství Novák
+88,2026-02-24,BV-2026-033,Úhrada přijaté faktury FAP-2026-021,321000,221000,25000,300 - Režie,,Platba z účtu - VS021,Truhlářství Novák
+89,2026-02-24,BV-2026-034,Úhrada vydané faktury FA-2026-013,221000,311000,88629,100 - Výroba,ZAK-2026-02,Párovací symbol: 26-013,Soukromá osoba - Novotný
+90,2026-02-27,FA-2026-016,Faktura vydaná - prodej materiálu a odřezků,311000,604000,16649,200 - Prodejna,,Standardní zaúčtování,Dřevo Trade s.r.o.
+91,2026-02-27,BV-2026-035,Úhrada vydané faktury FA-2026-014,221000,311000,177176,100 - Výroba,ZAK-2026-03,Párovací symbol: 26-014,Truhlářství Novák
+92,2026-02-27,FAP-2026-022,Faktura přijatá - inzerce a reklama,518000,321000,12745,300 - Režie,,,Truhlářství Novák
+93,2026-02-28,VPD-2026-009,"VPD - nákup laků, lepidel a brusiva",501000,211000,2820,100 - Výroba,ZAK-2026-04,Standardní zaúčtování,
+94,2026-02-28,BV-2026-036,Úhrada vydané faktury FA-2026-015,221000,311000,144044,100 - Výroba,ZAK-2026-03,Párovací symbol: 26-015,Dřevo Trade s.r.o.
+95,2026-02-28,BV-2026-037,Úhrada přijaté faktury FAP-2026-022,321000,221000,12745,300 - Režie,,Platba z účtu - VS022,Truhlářství Novák
+96,2026-03-01,BV-2026-038,Úhrada vydané faktury FA-2026-016,221000,311000,16649,200 - Prodejna,,Párovací symbol: 26-016,Dřevo Trade s.r.o.
+97,2026-03-01,FAP-2026-023,Faktura přijatá - pronájem prostor a dílny,518000,321000,25000,300 - Režie,,Standardní zaúčtování,Dřevo Trade s.r.o.
+98,2026-03-01,PPD-2026-004,PPD - hotovostní tržba za doplňky,211000,601000,2995,200 - Prodejna,,Standardní zaúčtování,
+99,2026-03-03,FA-2026-017,Faktura vydaná - zakázková výroba nábytku,311000,601000,106597,100 - Výroba,ZAK-2026-03,Standardní zaúčtování,Truhlářství Novák
+100,2026-03-03,FAP-2026-024,Faktura přijatá - inzerce a reklama,518000,321000,14022,300 - Režie,,,Lignum a.s.
+101,2026-03-03,FA-2026-018,Faktura vydaná - zakázková výroba nábytku,311000,601000,36196,100 - Výroba,ZAK-2026-01,Standardní zaúčtování,Nábytek Komfort
+102,2026-03-06,FAP-2026-025,Faktura přijatá - inzerce a reklama,518000,321000,14287,300 - Režie,,Standardní zaúčtování,Truhlářství Novák
+103,2026-03-06,BV-2026-039,Úhrada přijaté faktury FAP-2026-023,321000,221000,25000,300 - Režie,,Platba z účtu - VS023,Dřevo Trade s.r.o.
+104,2026-03-06,FA-2026-019,Faktura vydaná - zakázková výroba nábytku,311000,601000,164974,100 - Výroba,ZAK-2026-02,,Nábytek Komfort
+105,2026-03-08,FAP-2026-026,Faktura přijatá - pronájem prostor a dílny,518000,321000,25000,300 - Režie,,Standardní zaúčtování,Nábytek Komfort

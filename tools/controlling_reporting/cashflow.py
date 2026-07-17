@@ -12,7 +12,7 @@ from dataclasses import dataclass, field
 from decimal import Decimal
 
 from .accounts import (
-    BANK_PREFIXES,
+    CASH_PREFIXES,
     DEPRECIATION_PREFIXES,
     FINANCING_PREFIXES,
     INCOME_TAX_PREFIXES,
@@ -85,7 +85,10 @@ class CashFlowStatement:
 
 
 def build_cash_flow_statement(
-    journal: Journal, trial_balance: TrialBalance, opening_cash: Decimal
+    journal: Journal,
+    trial_balance: TrialBalance,
+    opening_cash: Decimal,
+    cash_prefixes: tuple[str, ...] = CASH_PREFIXES,
 ) -> CashFlowStatement:
     odpisy = journal.md_turnover(DEPRECIATION_PREFIXES) - journal.dal_turnover(
         DEPRECIATION_PREFIXES
@@ -114,8 +117,8 @@ def build_cash_flow_statement(
         FINANCING_PREFIXES
     )
 
-    skutecna_zmena_bankovniho_uctu = journal.md_turnover(BANK_PREFIXES) - journal.dal_turnover(
-        BANK_PREFIXES
+    skutecna_zmena_bankovniho_uctu = journal.md_turnover(cash_prefixes) - journal.dal_turnover(
+        cash_prefixes
     )
 
     return CashFlowStatement(

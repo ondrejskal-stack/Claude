@@ -9,7 +9,7 @@ from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
-from .accounts import ChartOfAccounts
+from .accounts import CASH_PREFIXES, DIRECT_COST_PREFIXES, REVENUE_ACCOUNT_PREFIXES, ChartOfAccounts
 from .cashflow import CashFlowStatement, build_cash_flow_statement
 from .checks import CheckResult, all_ok, run_checks
 from .game_view import ClientRow, GameRow, build_pohled_per_hra, build_pohled_per_klient
@@ -39,14 +39,25 @@ def build_report(
     journal_path: Path | str,
     opening_cash: Decimal,
     chart_path: Path | str | None = None,
+    cash_prefixes: tuple[str, ...] = CASH_PREFIXES,
+    zakazka_required_prefixes: tuple[str, ...] | None = DIRECT_COST_PREFIXES
+    + REVENUE_ACCOUNT_PREFIXES,
+    require_klient_on_revenue: bool = True,
 ) -> ReportBundle:
     journal = Journal.load(journal_path)
     chart = ChartOfAccounts.load(chart_path)
     trial_balance = build_trial_balance(journal, chart)
-    cash_flow = build_cash_flow_statement(journal, trial_balance, opening_cash)
+    cash_flow = build_cash_flow_statement(journal, trial_balance, opening_cash, cash_prefixes)
     per_hra = build_pohled_per_hra(journal)
     per_klient = build_pohled_per_klient(journal)
-    checks = run_checks(journal, chart, trial_balance, cash_flow)
+    checks = run_checks(
+        journal,
+        chart,
+        trial_balance,
+        cash_flow,
+        zakazka_required_prefixes=zakazka_required_prefixes,
+        require_klient_on_revenue=require_klient_on_revenue,
+    )
     return ReportBundle(
         journal=journal,
         chart=chart,

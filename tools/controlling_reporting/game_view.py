@@ -1,10 +1,18 @@
-"""Pohled per hra (zakázka) a per klient — manažerský reporting z dimenzí deníku."""
+"""Pohled per hra (zakázka) a per klient — manažerský reporting z dimenzí deníku.
+
+Přímý náklad/tržba zakázky se pozná univerzálně z dimenze: cokoli zaúčtované
+na nákladový (5xx) resp. výnosový (6xx) účet a zároveň nesoucí konkrétní kód
+zakázky. Nezávisí to na konkrétních číslech účtů, takže funguje na libovolné
+účtové osnově (jiná firma = jiné přímé náklady, viz Metodika bod 8: "Každý
+účetní zápis nese dimenze… Z toho automaticky vznikají pohledy per hra i per
+klient.").
+"""
 from __future__ import annotations
 
 from dataclasses import dataclass
 from decimal import Decimal
 
-from .accounts import DIRECT_COST_PREFIXES, REVENUE_ACCOUNT_PREFIXES
+from .accounts import COST_PREFIX, REVENUE_PREFIX
 from .journal import Journal
 
 NON_GAME_ZAKAZKA = "REZIE"
@@ -41,7 +49,7 @@ def build_pohled_per_hra(journal: Journal) -> list[GameRow]:
             (
                 e.castka
                 for e in journal.entries
-                if e.zakazka == z and e.dal.startswith(REVENUE_ACCOUNT_PREFIXES)
+                if e.zakazka == z and e.dal.startswith(REVENUE_PREFIX)
             ),
             Decimal(0),
         )
@@ -49,7 +57,7 @@ def build_pohled_per_hra(journal: Journal) -> list[GameRow]:
             (
                 e.castka
                 for e in journal.entries
-                if e.zakazka == z and e.md.startswith(DIRECT_COST_PREFIXES)
+                if e.zakazka == z and e.md.startswith(COST_PREFIX)
             ),
             Decimal(0),
         )
@@ -65,7 +73,7 @@ def build_pohled_per_klient(journal: Journal) -> list[ClientRow]:
             (
                 e.castka
                 for e in journal.entries
-                if e.klient == k and e.dal.startswith(REVENUE_ACCOUNT_PREFIXES)
+                if e.klient == k and e.dal.startswith(REVENUE_PREFIX)
             ),
             Decimal(0),
         )
